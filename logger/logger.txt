@@ -1,0 +1,3291 @@
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Epoch id: 1, Training steps: 100, Avg loss: 1.954
+Epoch id: 1, Training steps: 200, Avg loss: 1.947
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Epoch id: 1, Training steps: 100, Avg loss: 1.954
+Epoch id: 1, Training steps: 200, Avg loss: 1.947
+Epoch id: 1, Training steps: 300, Avg loss: 1.945
+Epoch id: 1, Training steps: 400, Avg loss: 1.941
+Epoch id: 1, Training steps: 500, Avg loss: 1.938
+Epoch id: 1, Training steps: 600, Avg loss: 1.926
+Epoch id: 1, Training steps: 700, Avg loss: 1.910
+Epoch id: 1, Training steps: 800, Avg loss: 1.914
+Epoch id: 1, Training steps: 900, Avg loss: 1.896
+Epoch id: 1, Training steps: 1000, Avg loss: 1.868
+Epoch id: 1, Training steps: 1100, Avg loss: 1.860
+Epoch id: 1, Training steps: 1200, Avg loss: 1.831
+Epoch id: 1, Training steps: 1300, Avg loss: 1.826
+Epoch id: 1, Training steps: 1400, Avg loss: 1.783
+Epoch id: 1, Training steps: 1500, Avg loss: 1.770
+Epoch id: 1, Training steps: 1600, Avg loss: 1.705
+Epoch id: 1, Training steps: 1700, Avg loss: 1.723
+              precision    recall  f1-score   support
+
+           0      0.303     0.203     0.243       212
+           1      0.549     0.524     0.537       490
+           2      0.278     0.081     0.126       123
+           3      0.417     0.082     0.137       245
+           4      0.184     0.361     0.243       194
+           5      0.077     0.031     0.044        65
+           6      0.138     0.459     0.212        98
+
+    accuracy                          0.313      1427
+   macro avg      0.278     0.249     0.220      1427
+weighted avg      0.367     0.313     0.304      1427
+
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Epoch id: 1, Training steps: 100, Avg loss: 1.954
+Epoch id: 1, Training steps: 200, Avg loss: 1.947
+Epoch id: 1, Training steps: 300, Avg loss: 1.945
+Epoch id: 1, Training steps: 400, Avg loss: 1.941
+Epoch id: 1, Training steps: 500, Avg loss: 1.938
+Epoch id: 1, Training steps: 600, Avg loss: 1.926
+Epoch id: 1, Training steps: 700, Avg loss: 1.910
+Epoch id: 1, Training steps: 800, Avg loss: 1.914
+Epoch id: 1, Training steps: 900, Avg loss: 1.896
+Epoch id: 1, Training steps: 1000, Avg loss: 1.868
+Epoch id: 1, Training steps: 1100, Avg loss: 1.860
+Epoch id: 1, Training steps: 1200, Avg loss: 1.831
+Epoch id: 1, Training steps: 1300, Avg loss: 1.826
+Epoch id: 1, Training steps: 1400, Avg loss: 1.783
+Epoch id: 1, Training steps: 1500, Avg loss: 1.770
+Epoch id: 1, Training steps: 1600, Avg loss: 1.705
+Epoch id: 1, Training steps: 1700, Avg loss: 1.723
+              precision    recall  f1-score   support
+
+           0      0.303     0.203     0.243       212
+           1      0.549     0.524     0.537       490
+           2      0.278     0.081     0.126       123
+           3      0.417     0.082     0.137       245
+           4      0.184     0.361     0.243       194
+           5      0.077     0.031     0.044        65
+           6      0.138     0.459     0.212        98
+
+    accuracy                          0.313      1427
+   macro avg      0.278     0.249     0.220      1427
+weighted avg      0.367     0.313     0.304      1427
+
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Epoch id: 1, Training steps: 100, Avg loss: 1.954
+Epoch id: 1, Training steps: 200, Avg loss: 1.947
+Epoch id: 1, Training steps: 300, Avg loss: 1.945
+Epoch id: 1, Training steps: 400, Avg loss: 1.941
+Epoch id: 1, Training steps: 500, Avg loss: 1.938
+Epoch id: 1, Training steps: 600, Avg loss: 1.926
+Epoch id: 1, Training steps: 700, Avg loss: 1.910
+Epoch id: 1, Training steps: 800, Avg loss: 1.914
+Epoch id: 1, Training steps: 900, Avg loss: 1.896
+Epoch id: 1, Training steps: 1000, Avg loss: 1.868
+Epoch id: 1, Training steps: 1100, Avg loss: 1.860
+Epoch id: 1, Training steps: 1200, Avg loss: 1.831
+Epoch id: 1, Training steps: 1300, Avg loss: 1.826
+Epoch id: 1, Training steps: 1400, Avg loss: 1.783
+Epoch id: 1, Training steps: 1500, Avg loss: 1.770
+Epoch id: 1, Training steps: 1600, Avg loss: 1.705
+Epoch id: 1, Training steps: 1700, Avg loss: 1.723
+              precision    recall  f1-score   support
+
+           0      0.303     0.203     0.243       212
+           1      0.549     0.524     0.537       490
+           2      0.278     0.081     0.126       123
+           3      0.417     0.082     0.137       245
+           4      0.184     0.361     0.243       194
+           5      0.077     0.031     0.044        65
+           6      0.138     0.459     0.212        98
+
+    accuracy                          0.313      1427
+   macro avg      0.278     0.249     0.220      1427
+weighted avg      0.367     0.313     0.304      1427
+
+Epoch id: 2, Training steps: 100, Avg loss: 2.558
+Epoch id: 2, Training steps: 200, Avg loss: 1.650
+Epoch id: 2, Training steps: 300, Avg loss: 1.670
+Epoch id: 2, Training steps: 400, Avg loss: 1.642
+Epoch id: 2, Training steps: 500, Avg loss: 1.578
+Epoch id: 2, Training steps: 600, Avg loss: 1.522
+Epoch id: 2, Training steps: 700, Avg loss: 1.523
+Epoch id: 2, Training steps: 800, Avg loss: 1.573
+Epoch id: 2, Training steps: 900, Avg loss: 1.531
+Epoch id: 2, Training steps: 1000, Avg loss: 1.480
+Epoch id: 2, Training steps: 1100, Avg loss: 1.432
+Epoch id: 2, Training steps: 1200, Avg loss: 1.436
+Epoch id: 2, Training steps: 1300, Avg loss: 1.497
+Epoch id: 2, Training steps: 1400, Avg loss: 1.483
+Epoch id: 2, Training steps: 1500, Avg loss: 1.448
+Epoch id: 2, Training steps: 1600, Avg loss: 1.423
+Epoch id: 2, Training steps: 1700, Avg loss: 1.401
+              precision    recall  f1-score   support
+
+           0      0.268     0.340     0.299       212
+           1      0.641     0.571     0.604       490
+           2      0.219     0.203     0.211       123
+           3      0.523     0.506     0.515       245
+           4      0.306     0.407     0.350       194
+           5      0.342     0.200     0.252        65
+           6      0.392     0.296     0.337        98
+
+    accuracy                          0.436      1427
+   macro avg      0.384     0.361     0.367      1427
+weighted avg      0.453     0.436     0.441      1427
+
+Epoch id: 3, Training steps: 100, Avg loss: 2.127
+Epoch id: 3, Training steps: 200, Avg loss: 1.348
+Epoch id: 3, Training steps: 300, Avg loss: 1.429
+Epoch id: 3, Training steps: 400, Avg loss: 1.393
+Epoch id: 3, Training steps: 500, Avg loss: 1.324
+Epoch id: 3, Training steps: 600, Avg loss: 1.272
+Epoch id: 3, Training steps: 700, Avg loss: 1.270
+Epoch id: 3, Training steps: 800, Avg loss: 1.349
+Epoch id: 3, Training steps: 900, Avg loss: 1.304
+Epoch id: 3, Training steps: 1000, Avg loss: 1.279
+Epoch id: 3, Training steps: 1100, Avg loss: 1.249
+Epoch id: 3, Training steps: 1200, Avg loss: 1.250
+Epoch id: 3, Training steps: 1300, Avg loss: 1.333
+Epoch id: 3, Training steps: 1400, Avg loss: 1.328
+Epoch id: 3, Training steps: 1500, Avg loss: 1.303
+Epoch id: 3, Training steps: 1600, Avg loss: 1.252
+Epoch id: 3, Training steps: 1700, Avg loss: 1.227
+              precision    recall  f1-score   support
+
+           0      0.289     0.344     0.314       212
+           1      0.663     0.559     0.607       490
+           2      0.237     0.252     0.244       123
+           3      0.500     0.571     0.533       245
+           4      0.324     0.412     0.363       194
+           5      0.439     0.277     0.340        65
+           6      0.435     0.276     0.338        98
+
+    accuracy                          0.451      1427
+   macro avg      0.412     0.385     0.391      1427
+weighted avg      0.471     0.451     0.456      1427
+
+Epoch id: 4, Training steps: 100, Avg loss: 1.914
+Epoch id: 4, Training steps: 200, Avg loss: 1.222
+Epoch id: 4, Training steps: 300, Avg loss: 1.309
+Epoch id: 4, Training steps: 400, Avg loss: 1.270
+Epoch id: 4, Training steps: 500, Avg loss: 1.206
+Epoch id: 4, Training steps: 600, Avg loss: 1.141
+Epoch id: 4, Training steps: 700, Avg loss: 1.153
+Epoch id: 4, Training steps: 800, Avg loss: 1.245
+Epoch id: 4, Training steps: 900, Avg loss: 1.205
+Epoch id: 4, Training steps: 1000, Avg loss: 1.173
+Epoch id: 4, Training steps: 1100, Avg loss: 1.157
+Epoch id: 4, Training steps: 1200, Avg loss: 1.158
+Epoch id: 4, Training steps: 1300, Avg loss: 1.228
+Epoch id: 4, Training steps: 1400, Avg loss: 1.234
+Epoch id: 4, Training steps: 1500, Avg loss: 1.210
+Epoch id: 4, Training steps: 1600, Avg loss: 1.162
+Epoch id: 4, Training steps: 1700, Avg loss: 1.110
+              precision    recall  f1-score   support
+
+           0      0.287     0.344     0.313       212
+           1      0.685     0.498     0.577       490
+           2      0.243     0.293     0.266       123
+           3      0.502     0.604     0.548       245
+           4      0.309     0.397     0.348       194
+           5      0.344     0.338     0.341        65
+           6      0.410     0.255     0.314        98
+
+    accuracy                          0.438      1427
+   macro avg      0.397     0.390     0.387      1427
+weighted avg      0.471     0.438     0.446      1427
+
+Epoch id: 5, Training steps: 100, Avg loss: 1.760
+Epoch id: 5, Training steps: 200, Avg loss: 1.129
+Epoch id: 5, Training steps: 300, Avg loss: 1.226
+Epoch id: 5, Training steps: 400, Avg loss: 1.170
+Epoch id: 5, Training steps: 500, Avg loss: 1.111
+Epoch id: 5, Training steps: 600, Avg loss: 1.069
+Epoch id: 5, Training steps: 700, Avg loss: 1.066
+Epoch id: 5, Training steps: 800, Avg loss: 1.164
+Epoch id: 5, Training steps: 900, Avg loss: 1.117
+Epoch id: 5, Training steps: 1000, Avg loss: 1.093
+Epoch id: 5, Training steps: 1100, Avg loss: 1.079
+Epoch id: 5, Training steps: 1200, Avg loss: 1.085
+Epoch id: 5, Training steps: 1300, Avg loss: 1.140
+Epoch id: 5, Training steps: 1400, Avg loss: 1.148
+Epoch id: 5, Training steps: 1500, Avg loss: 1.132
+Epoch id: 5, Training steps: 1600, Avg loss: 1.078
+Epoch id: 5, Training steps: 1700, Avg loss: 1.040
+              precision    recall  f1-score   support
+
+           0      0.297     0.330     0.312       212
+           1      0.678     0.508     0.581       490
+           2      0.237     0.301     0.265       123
+           3      0.495     0.580     0.534       245
+           4      0.341     0.407     0.371       194
+           5      0.278     0.338     0.306        65
+           6      0.329     0.235     0.274        98
+
+    accuracy                          0.436      1427
+   macro avg      0.379     0.386     0.378      1427
+weighted avg      0.464     0.436     0.444      1427
+
+Epoch id: 6, Training steps: 100, Avg loss: 1.643
+Epoch id: 6, Training steps: 200, Avg loss: 1.052
+Epoch id: 6, Training steps: 300, Avg loss: 1.155
+Epoch id: 6, Training steps: 400, Avg loss: 1.103
+Epoch id: 6, Training steps: 500, Avg loss: 1.031
+Epoch id: 6, Training steps: 600, Avg loss: 1.012
+Epoch id: 6, Training steps: 700, Avg loss: 0.995
+Epoch id: 6, Training steps: 800, Avg loss: 1.088
+Epoch id: 6, Training steps: 900, Avg loss: 1.051
+Epoch id: 6, Training steps: 1000, Avg loss: 1.027
+Epoch id: 6, Training steps: 1100, Avg loss: 1.014
+Epoch id: 6, Training steps: 1200, Avg loss: 1.017
+Epoch id: 6, Training steps: 1300, Avg loss: 1.075
+Epoch id: 6, Training steps: 1400, Avg loss: 1.097
+Epoch id: 6, Training steps: 1500, Avg loss: 1.083
+Epoch id: 6, Training steps: 1600, Avg loss: 1.010
+Epoch id: 6, Training steps: 1700, Avg loss: 0.962
+              precision    recall  f1-score   support
+
+           0      0.295     0.349     0.320       212
+           1      0.685     0.510     0.585       490
+           2      0.239     0.301     0.266       123
+           3      0.489     0.563     0.524       245
+           4      0.336     0.397     0.364       194
+           5      0.270     0.308     0.288        65
+           6      0.352     0.255     0.296        98
+
+    accuracy                          0.435      1427
+   macro avg      0.381     0.383     0.377      1427
+weighted avg      0.466     0.435     0.444      1427
+
+Epoch id: 7, Training steps: 100, Avg loss: 1.544
+Epoch id: 7, Training steps: 200, Avg loss: 0.990
+Epoch id: 7, Training steps: 300, Avg loss: 1.083
+Epoch id: 7, Training steps: 400, Avg loss: 1.026
+Epoch id: 7, Training steps: 500, Avg loss: 0.986
+Epoch id: 7, Training steps: 600, Avg loss: 0.976
+Epoch id: 7, Training steps: 700, Avg loss: 0.947
+Epoch id: 7, Training steps: 800, Avg loss: 1.031
+Epoch id: 7, Training steps: 900, Avg loss: 0.988
+Epoch id: 7, Training steps: 1000, Avg loss: 0.957
+Epoch id: 7, Training steps: 1100, Avg loss: 0.960
+Epoch id: 7, Training steps: 1200, Avg loss: 0.971
+Epoch id: 7, Training steps: 1300, Avg loss: 1.003
+Epoch id: 7, Training steps: 1400, Avg loss: 1.028
+Epoch id: 7, Training steps: 1500, Avg loss: 1.033
+Epoch id: 7, Training steps: 1600, Avg loss: 0.949
+Epoch id: 7, Training steps: 1700, Avg loss: 0.887
+              precision    recall  f1-score   support
+
+           0      0.294     0.344     0.317       212
+           1      0.676     0.541     0.601       490
+           2      0.222     0.293     0.253       123
+           3      0.504     0.559     0.530       245
+           4      0.333     0.356     0.344       194
+           5      0.247     0.308     0.274        65
+           6      0.369     0.245     0.294        98
+
+    accuracy                          0.437      1427
+   macro avg      0.378     0.378     0.373      1427
+weighted avg      0.463     0.437     0.446      1427
+
+Epoch id: 8, Training steps: 100, Avg loss: 1.461
+Epoch id: 8, Training steps: 200, Avg loss: 0.938
+Epoch id: 8, Training steps: 300, Avg loss: 1.009
+Epoch id: 8, Training steps: 400, Avg loss: 0.963
+Epoch id: 8, Training steps: 500, Avg loss: 0.924
+Epoch id: 8, Training steps: 600, Avg loss: 0.908
+Epoch id: 8, Training steps: 700, Avg loss: 0.901
+Epoch id: 8, Training steps: 800, Avg loss: 0.973
+Epoch id: 8, Training steps: 900, Avg loss: 0.943
+Epoch id: 8, Training steps: 1000, Avg loss: 0.894
+Epoch id: 8, Training steps: 1100, Avg loss: 0.908
+Epoch id: 8, Training steps: 1200, Avg loss: 0.928
+Epoch id: 8, Training steps: 1300, Avg loss: 0.962
+Epoch id: 8, Training steps: 1400, Avg loss: 0.963
+Epoch id: 8, Training steps: 1500, Avg loss: 0.973
+Epoch id: 8, Training steps: 1600, Avg loss: 0.892
+Epoch id: 8, Training steps: 1700, Avg loss: 0.816
+              precision    recall  f1-score   support
+
+           0      0.287     0.344     0.313       212
+           1      0.673     0.547     0.604       490
+           2      0.212     0.285     0.243       123
+           3      0.500     0.551     0.524       245
+           4      0.347     0.340     0.344       194
+           5      0.233     0.308     0.265        65
+           6      0.344     0.224     0.272        98
+
+    accuracy                          0.434      1427
+   macro avg      0.371     0.371     0.366      1427
+weighted avg      0.459     0.434     0.442      1427
+
+Epoch id: 9, Training steps: 100, Avg loss: 1.374
+Epoch id: 9, Training steps: 200, Avg loss: 0.876
+Epoch id: 9, Training steps: 300, Avg loss: 0.963
+Epoch id: 9, Training steps: 400, Avg loss: 0.895
+Epoch id: 9, Training steps: 500, Avg loss: 0.867
+Epoch id: 9, Training steps: 600, Avg loss: 0.858
+Epoch id: 9, Training steps: 700, Avg loss: 0.845
+Epoch id: 9, Training steps: 800, Avg loss: 0.922
+Epoch id: 9, Training steps: 900, Avg loss: 0.892
+Epoch id: 9, Training steps: 1000, Avg loss: 0.844
+Epoch id: 9, Training steps: 1100, Avg loss: 0.866
+Epoch id: 9, Training steps: 1200, Avg loss: 0.892
+Epoch id: 9, Training steps: 1300, Avg loss: 0.898
+Epoch id: 9, Training steps: 1400, Avg loss: 0.940
+Epoch id: 9, Training steps: 1500, Avg loss: 0.907
+Epoch id: 9, Training steps: 1600, Avg loss: 0.841
+Epoch id: 9, Training steps: 1700, Avg loss: 0.795
+              precision    recall  f1-score   support
+
+           0      0.278     0.354     0.311       212
+           1      0.673     0.547     0.604       490
+           2      0.205     0.276     0.235       123
+           3      0.518     0.522     0.520       245
+           4      0.332     0.345     0.338       194
+           5      0.235     0.292     0.260        65
+           6      0.349     0.224     0.273        98
+
+    accuracy                          0.430      1427
+   macro avg      0.370     0.366     0.363      1427
+weighted avg      0.459     0.430     0.440      1427
+
+Epoch id: 10, Training steps: 100, Avg loss: 1.288
+Epoch id: 10, Training steps: 200, Avg loss: 0.849
+Epoch id: 10, Training steps: 300, Avg loss: 0.925
+Epoch id: 10, Training steps: 400, Avg loss: 0.862
+Epoch id: 10, Training steps: 500, Avg loss: 0.838
+Epoch id: 10, Training steps: 600, Avg loss: 0.814
+Epoch id: 10, Training steps: 700, Avg loss: 0.797
+Epoch id: 10, Training steps: 800, Avg loss: 0.890
+Epoch id: 10, Training steps: 900, Avg loss: 0.876
+Epoch id: 10, Training steps: 1000, Avg loss: 0.796
+Epoch id: 10, Training steps: 1100, Avg loss: 0.830
+Epoch id: 10, Training steps: 1200, Avg loss: 0.824
+Epoch id: 10, Training steps: 1300, Avg loss: 0.871
+Epoch id: 10, Training steps: 1400, Avg loss: 0.880
+Epoch id: 10, Training steps: 1500, Avg loss: 0.878
+Epoch id: 10, Training steps: 1600, Avg loss: 0.806
+Epoch id: 10, Training steps: 1700, Avg loss: 0.739
+              precision    recall  f1-score   support
+
+           0      0.277     0.363     0.314       212
+           1      0.686     0.543     0.606       490
+           2      0.188     0.228     0.206       123
+           3      0.513     0.559     0.535       245
+           4      0.337     0.351     0.343       194
+           5      0.250     0.292     0.270        65
+           6      0.313     0.214     0.255        98
+
+    accuracy                          0.432      1427
+   macro avg      0.366     0.364     0.361      1427
+weighted avg      0.460     0.432     0.441      1427
+
+Epoch id: 11, Training steps: 100, Avg loss: 1.253
+Epoch id: 11, Training steps: 200, Avg loss: 0.794
+Epoch id: 11, Training steps: 300, Avg loss: 0.882
+Epoch id: 11, Training steps: 400, Avg loss: 0.806
+Epoch id: 11, Training steps: 500, Avg loss: 0.814
+Epoch id: 11, Training steps: 600, Avg loss: 0.777
+Epoch id: 11, Training steps: 700, Avg loss: 0.763
+Epoch id: 11, Training steps: 800, Avg loss: 0.860
+Epoch id: 11, Training steps: 900, Avg loss: 0.832
+Epoch id: 11, Training steps: 1000, Avg loss: 0.775
+Epoch id: 11, Training steps: 1100, Avg loss: 0.783
+Epoch id: 11, Training steps: 1200, Avg loss: 0.800
+Epoch id: 11, Training steps: 1300, Avg loss: 0.821
+Epoch id: 11, Training steps: 1400, Avg loss: 0.848
+Epoch id: 11, Training steps: 1500, Avg loss: 0.845
+Epoch id: 11, Training steps: 1600, Avg loss: 0.754
+Epoch id: 11, Training steps: 1700, Avg loss: 0.711
+              precision    recall  f1-score   support
+
+           0      0.277     0.368     0.316       212
+           1      0.688     0.557     0.616       490
+           2      0.195     0.252     0.220       123
+           3      0.512     0.510     0.511       245
+           4      0.345     0.351     0.348       194
+           5      0.260     0.308     0.282        65
+           6      0.338     0.245     0.284        98
+
+    accuracy                          0.434      1427
+   macro avg      0.373     0.370     0.368      1427
+weighted avg      0.464     0.434     0.445      1427
+
+Epoch id: 12, Training steps: 100, Avg loss: 1.171
+Epoch id: 12, Training steps: 200, Avg loss: 0.756
+Epoch id: 12, Training steps: 300, Avg loss: 0.845
+Epoch id: 12, Training steps: 400, Avg loss: 0.779
+Epoch id: 12, Training steps: 500, Avg loss: 0.782
+Epoch id: 12, Training steps: 600, Avg loss: 0.732
+Epoch id: 12, Training steps: 700, Avg loss: 0.701
+Epoch id: 12, Training steps: 800, Avg loss: 0.800
+Epoch id: 12, Training steps: 900, Avg loss: 0.798
+Epoch id: 12, Training steps: 1000, Avg loss: 0.734
+Epoch id: 12, Training steps: 1100, Avg loss: 0.785
+Epoch id: 12, Training steps: 1200, Avg loss: 0.784
+Epoch id: 12, Training steps: 1300, Avg loss: 0.797
+Epoch id: 12, Training steps: 1400, Avg loss: 0.809
+Epoch id: 12, Training steps: 1500, Avg loss: 0.819
+Epoch id: 12, Training steps: 1600, Avg loss: 0.724
+Epoch id: 12, Training steps: 1700, Avg loss: 0.683
+              precision    recall  f1-score   support
+
+           0      0.279     0.373     0.319       212
+           1      0.691     0.569     0.624       490
+           2      0.204     0.244     0.222       123
+           3      0.508     0.502     0.505       245
+           4      0.332     0.330     0.331       194
+           5      0.247     0.308     0.274        65
+           6      0.299     0.235     0.263        98
+
+    accuracy                          0.433      1427
+   macro avg      0.366     0.366     0.363      1427
+weighted avg      0.460     0.433     0.443      1427
+
+Epoch id: 13, Training steps: 100, Avg loss: 1.135
+Epoch id: 13, Training steps: 200, Avg loss: 0.723
+Epoch id: 13, Training steps: 300, Avg loss: 0.807
+Epoch id: 13, Training steps: 400, Avg loss: 0.758
+Epoch id: 13, Training steps: 500, Avg loss: 0.735
+Epoch id: 13, Training steps: 600, Avg loss: 0.715
+Epoch id: 13, Training steps: 700, Avg loss: 0.692
+Epoch id: 13, Training steps: 800, Avg loss: 0.798
+Epoch id: 13, Training steps: 900, Avg loss: 0.764
+Epoch id: 13, Training steps: 1000, Avg loss: 0.711
+Epoch id: 13, Training steps: 1100, Avg loss: 0.753
+Epoch id: 13, Training steps: 1200, Avg loss: 0.746
+Epoch id: 13, Training steps: 1300, Avg loss: 0.775
+Epoch id: 13, Training steps: 1400, Avg loss: 0.797
+Epoch id: 13, Training steps: 1500, Avg loss: 0.788
+Epoch id: 13, Training steps: 1600, Avg loss: 0.695
+Epoch id: 13, Training steps: 1700, Avg loss: 0.657
+              precision    recall  f1-score   support
+
+           0      0.268     0.354     0.305       212
+           1      0.670     0.571     0.617       490
+           2      0.189     0.203     0.196       123
+           3      0.519     0.514     0.516       245
+           4      0.324     0.345     0.334       194
+           5      0.254     0.277     0.265        65
+           6      0.303     0.235     0.264        98
+
+    accuracy                          0.430      1427
+   macro avg      0.361     0.357     0.357      1427
+weighted avg      0.451     0.430     0.438      1427
+
+Epoch id: 14, Training steps: 100, Avg loss: 1.085
+Epoch id: 14, Training steps: 200, Avg loss: 0.706
+Epoch id: 14, Training steps: 300, Avg loss: 0.774
+Epoch id: 14, Training steps: 400, Avg loss: 0.719
+Epoch id: 14, Training steps: 500, Avg loss: 0.713
+Epoch id: 14, Training steps: 600, Avg loss: 0.675
+Epoch id: 14, Training steps: 700, Avg loss: 0.652
+Epoch id: 14, Training steps: 800, Avg loss: 0.782
+Epoch id: 14, Training steps: 900, Avg loss: 0.745
+Epoch id: 14, Training steps: 1000, Avg loss: 0.681
+Epoch id: 14, Training steps: 1100, Avg loss: 0.715
+Epoch id: 14, Training steps: 1200, Avg loss: 0.733
+Epoch id: 14, Training steps: 1300, Avg loss: 0.748
+Epoch id: 14, Training steps: 1400, Avg loss: 0.782
+Epoch id: 14, Training steps: 1500, Avg loss: 0.770
+Epoch id: 14, Training steps: 1600, Avg loss: 0.670
+Epoch id: 14, Training steps: 1700, Avg loss: 0.623
+              precision    recall  f1-score   support
+
+           0      0.271     0.349     0.305       212
+           1      0.667     0.571     0.615       490
+           2      0.190     0.187     0.189       123
+           3      0.508     0.514     0.511       245
+           4      0.310     0.335     0.322       194
+           5      0.279     0.292     0.286        65
+           6      0.299     0.265     0.281        98
+
+    accuracy                          0.430      1427
+   macro avg      0.361     0.359     0.358      1427
+weighted avg      0.448     0.430     0.437      1427
+
+Epoch id: 15, Training steps: 100, Avg loss: 1.058
+Epoch id: 15, Training steps: 200, Avg loss: 0.684
+Epoch id: 15, Training steps: 300, Avg loss: 0.764
+Epoch id: 15, Training steps: 400, Avg loss: 0.700
+Epoch id: 15, Training steps: 500, Avg loss: 0.691
+Epoch id: 15, Training steps: 600, Avg loss: 0.661
+Epoch id: 15, Training steps: 700, Avg loss: 0.643
+Epoch id: 15, Training steps: 800, Avg loss: 0.758
+Epoch id: 15, Training steps: 900, Avg loss: 0.730
+Epoch id: 15, Training steps: 1000, Avg loss: 0.679
+Epoch id: 15, Training steps: 1100, Avg loss: 0.715
+Epoch id: 15, Training steps: 1200, Avg loss: 0.716
+Epoch id: 15, Training steps: 1300, Avg loss: 0.742
+Epoch id: 15, Training steps: 1400, Avg loss: 0.749
+Epoch id: 15, Training steps: 1500, Avg loss: 0.736
+Epoch id: 15, Training steps: 1600, Avg loss: 0.657
+Epoch id: 15, Training steps: 1700, Avg loss: 0.610
+              precision    recall  f1-score   support
+
+           0      0.273     0.330     0.299       212
+           1      0.686     0.561     0.617       490
+           2      0.180     0.179     0.180       123
+           3      0.493     0.555     0.522       245
+           4      0.309     0.356     0.331       194
+           5      0.291     0.246     0.267        65
+           6      0.298     0.286     0.292        98
+
+    accuracy                          0.432      1427
+   macro avg      0.362     0.359     0.358      1427
+weighted avg      0.452     0.432     0.439      1427
+
+Test set evaluation.
+The number of evaluation instances:  1428
+              precision    recall  f1-score   support
+
+           0      0.261     0.292     0.276       212
+           1      0.658     0.571     0.611       489
+           2      0.276     0.325     0.299       123
+           3      0.483     0.531     0.506       245
+           4      0.352     0.387     0.369       194
+           5      0.268     0.227     0.246        66
+           6      0.390     0.327     0.356        98
+
+    accuracy                          0.444      1427
+   macro avg      0.384     0.380     0.380      1427
+weighted avg      0.458     0.444     0.449      1427
+
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Epoch id: 1, Training steps: 100, Avg loss: 1.954
+Epoch id: 1, Training steps: 200, Avg loss: 1.947
+Epoch id: 1, Training steps: 300, Avg loss: 1.945
+Epoch id: 1, Training steps: 400, Avg loss: 1.941
+Epoch id: 1, Training steps: 500, Avg loss: 1.938
+Epoch id: 1, Training steps: 600, Avg loss: 1.926
+Epoch id: 1, Training steps: 700, Avg loss: 1.910
+Epoch id: 1, Training steps: 800, Avg loss: 1.914
+Epoch id: 1, Training steps: 900, Avg loss: 1.896
+Epoch id: 1, Training steps: 1000, Avg loss: 1.868
+Epoch id: 1, Training steps: 1100, Avg loss: 1.860
+Epoch id: 1, Training steps: 1200, Avg loss: 1.831
+Epoch id: 1, Training steps: 1300, Avg loss: 1.826
+Epoch id: 1, Training steps: 1400, Avg loss: 1.783
+Epoch id: 1, Training steps: 1500, Avg loss: 1.770
+Epoch id: 1, Training steps: 1600, Avg loss: 1.705
+Epoch id: 1, Training steps: 1700, Avg loss: 1.723
+              precision    recall  f1-score   support
+
+           0      0.303     0.203     0.243       212
+           1      0.549     0.524     0.537       490
+           2      0.278     0.081     0.126       123
+           3      0.417     0.082     0.137       245
+           4      0.184     0.361     0.243       194
+           5      0.077     0.031     0.044        65
+           6      0.138     0.459     0.212        98
+
+    accuracy                          0.313      1427
+   macro avg      0.278     0.249     0.220      1427
+weighted avg      0.367     0.313     0.304      1427
+
+Epoch id: 2, Training steps: 100, Avg loss: 2.558
+Epoch id: 2, Training steps: 200, Avg loss: 1.650
+Epoch id: 2, Training steps: 300, Avg loss: 1.670
+Epoch id: 2, Training steps: 400, Avg loss: 1.642
+Epoch id: 2, Training steps: 500, Avg loss: 1.578
+Epoch id: 2, Training steps: 600, Avg loss: 1.522
+Epoch id: 2, Training steps: 700, Avg loss: 1.523
+Epoch id: 2, Training steps: 800, Avg loss: 1.573
+Epoch id: 2, Training steps: 900, Avg loss: 1.531
+Epoch id: 2, Training steps: 1000, Avg loss: 1.480
+Epoch id: 2, Training steps: 1100, Avg loss: 1.432
+Epoch id: 2, Training steps: 1200, Avg loss: 1.436
+Epoch id: 2, Training steps: 1300, Avg loss: 1.497
+Epoch id: 2, Training steps: 1400, Avg loss: 1.483
+Epoch id: 2, Training steps: 1500, Avg loss: 1.448
+Epoch id: 2, Training steps: 1600, Avg loss: 1.423
+Epoch id: 2, Training steps: 1700, Avg loss: 1.401
+              precision    recall  f1-score   support
+
+           0      0.268     0.340     0.299       212
+           1      0.641     0.571     0.604       490
+           2      0.219     0.203     0.211       123
+           3      0.523     0.506     0.515       245
+           4      0.306     0.407     0.350       194
+           5      0.342     0.200     0.252        65
+           6      0.392     0.296     0.337        98
+
+    accuracy                          0.436      1427
+   macro avg      0.384     0.361     0.367      1427
+weighted avg      0.453     0.436     0.441      1427
+
+Epoch id: 3, Training steps: 100, Avg loss: 2.127
+Epoch id: 3, Training steps: 200, Avg loss: 1.348
+Epoch id: 3, Training steps: 300, Avg loss: 1.429
+Epoch id: 3, Training steps: 400, Avg loss: 1.393
+Epoch id: 3, Training steps: 500, Avg loss: 1.324
+Epoch id: 3, Training steps: 600, Avg loss: 1.272
+Epoch id: 3, Training steps: 700, Avg loss: 1.270
+Epoch id: 3, Training steps: 800, Avg loss: 1.349
+Epoch id: 3, Training steps: 900, Avg loss: 1.304
+Epoch id: 3, Training steps: 1000, Avg loss: 1.279
+Epoch id: 3, Training steps: 1100, Avg loss: 1.249
+Epoch id: 3, Training steps: 1200, Avg loss: 1.250
+Epoch id: 3, Training steps: 1300, Avg loss: 1.333
+Epoch id: 3, Training steps: 1400, Avg loss: 1.328
+Epoch id: 3, Training steps: 1500, Avg loss: 1.303
+Epoch id: 3, Training steps: 1600, Avg loss: 1.252
+Epoch id: 3, Training steps: 1700, Avg loss: 1.227
+              precision    recall  f1-score   support
+
+           0      0.289     0.344     0.314       212
+           1      0.663     0.559     0.607       490
+           2      0.237     0.252     0.244       123
+           3      0.500     0.571     0.533       245
+           4      0.324     0.412     0.363       194
+           5      0.439     0.277     0.340        65
+           6      0.435     0.276     0.338        98
+
+    accuracy                          0.451      1427
+   macro avg      0.412     0.385     0.391      1427
+weighted avg      0.471     0.451     0.456      1427
+
+Epoch id: 4, Training steps: 100, Avg loss: 1.914
+Epoch id: 4, Training steps: 200, Avg loss: 1.222
+Epoch id: 4, Training steps: 300, Avg loss: 1.309
+Epoch id: 4, Training steps: 400, Avg loss: 1.270
+Epoch id: 4, Training steps: 500, Avg loss: 1.206
+Epoch id: 4, Training steps: 600, Avg loss: 1.141
+Epoch id: 4, Training steps: 700, Avg loss: 1.153
+Epoch id: 4, Training steps: 800, Avg loss: 1.245
+Epoch id: 4, Training steps: 900, Avg loss: 1.205
+Epoch id: 4, Training steps: 1000, Avg loss: 1.173
+Epoch id: 4, Training steps: 1100, Avg loss: 1.157
+Epoch id: 4, Training steps: 1200, Avg loss: 1.158
+Epoch id: 4, Training steps: 1300, Avg loss: 1.228
+Epoch id: 4, Training steps: 1400, Avg loss: 1.234
+Epoch id: 4, Training steps: 1500, Avg loss: 1.210
+Epoch id: 4, Training steps: 1600, Avg loss: 1.162
+Epoch id: 4, Training steps: 1700, Avg loss: 1.110
+              precision    recall  f1-score   support
+
+           0      0.287     0.344     0.313       212
+           1      0.685     0.498     0.577       490
+           2      0.243     0.293     0.266       123
+           3      0.502     0.604     0.548       245
+           4      0.309     0.397     0.348       194
+           5      0.344     0.338     0.341        65
+           6      0.410     0.255     0.314        98
+
+    accuracy                          0.438      1427
+   macro avg      0.397     0.390     0.387      1427
+weighted avg      0.471     0.438     0.446      1427
+
+Epoch id: 5, Training steps: 100, Avg loss: 1.760
+Epoch id: 5, Training steps: 200, Avg loss: 1.129
+Epoch id: 5, Training steps: 300, Avg loss: 1.226
+Epoch id: 5, Training steps: 400, Avg loss: 1.170
+Epoch id: 5, Training steps: 500, Avg loss: 1.111
+Epoch id: 5, Training steps: 600, Avg loss: 1.069
+Epoch id: 5, Training steps: 700, Avg loss: 1.066
+Epoch id: 5, Training steps: 800, Avg loss: 1.164
+Epoch id: 5, Training steps: 900, Avg loss: 1.117
+Epoch id: 5, Training steps: 1000, Avg loss: 1.093
+Epoch id: 5, Training steps: 1100, Avg loss: 1.079
+Epoch id: 5, Training steps: 1200, Avg loss: 1.085
+Epoch id: 5, Training steps: 1300, Avg loss: 1.140
+Epoch id: 5, Training steps: 1400, Avg loss: 1.148
+Epoch id: 5, Training steps: 1500, Avg loss: 1.132
+Epoch id: 5, Training steps: 1600, Avg loss: 1.078
+Epoch id: 5, Training steps: 1700, Avg loss: 1.040
+              precision    recall  f1-score   support
+
+           0      0.297     0.330     0.312       212
+           1      0.678     0.508     0.581       490
+           2      0.237     0.301     0.265       123
+           3      0.495     0.580     0.534       245
+           4      0.341     0.407     0.371       194
+           5      0.278     0.338     0.306        65
+           6      0.329     0.235     0.274        98
+
+    accuracy                          0.436      1427
+   macro avg      0.379     0.386     0.378      1427
+weighted avg      0.464     0.436     0.444      1427
+
+Epoch id: 6, Training steps: 100, Avg loss: 1.643
+Epoch id: 6, Training steps: 200, Avg loss: 1.052
+Epoch id: 6, Training steps: 300, Avg loss: 1.155
+Epoch id: 6, Training steps: 400, Avg loss: 1.103
+Epoch id: 6, Training steps: 500, Avg loss: 1.031
+Epoch id: 6, Training steps: 600, Avg loss: 1.012
+Epoch id: 6, Training steps: 700, Avg loss: 0.995
+Epoch id: 6, Training steps: 800, Avg loss: 1.088
+Epoch id: 6, Training steps: 900, Avg loss: 1.051
+Epoch id: 6, Training steps: 1000, Avg loss: 1.027
+Epoch id: 6, Training steps: 1100, Avg loss: 1.014
+Epoch id: 6, Training steps: 1200, Avg loss: 1.017
+Epoch id: 6, Training steps: 1300, Avg loss: 1.075
+Epoch id: 6, Training steps: 1400, Avg loss: 1.097
+Epoch id: 6, Training steps: 1500, Avg loss: 1.083
+Epoch id: 6, Training steps: 1600, Avg loss: 1.010
+Epoch id: 6, Training steps: 1700, Avg loss: 0.962
+              precision    recall  f1-score   support
+
+           0      0.295     0.349     0.320       212
+           1      0.685     0.510     0.585       490
+           2      0.239     0.301     0.266       123
+           3      0.489     0.563     0.524       245
+           4      0.336     0.397     0.364       194
+           5      0.270     0.308     0.288        65
+           6      0.352     0.255     0.296        98
+
+    accuracy                          0.435      1427
+   macro avg      0.381     0.383     0.377      1427
+weighted avg      0.466     0.435     0.444      1427
+
+Epoch id: 7, Training steps: 100, Avg loss: 1.544
+Epoch id: 7, Training steps: 200, Avg loss: 0.990
+Epoch id: 7, Training steps: 300, Avg loss: 1.083
+Epoch id: 7, Training steps: 400, Avg loss: 1.026
+Epoch id: 7, Training steps: 500, Avg loss: 0.986
+Epoch id: 7, Training steps: 600, Avg loss: 0.976
+Epoch id: 7, Training steps: 700, Avg loss: 0.947
+Epoch id: 7, Training steps: 800, Avg loss: 1.031
+Epoch id: 7, Training steps: 900, Avg loss: 0.988
+Epoch id: 7, Training steps: 1000, Avg loss: 0.957
+Epoch id: 7, Training steps: 1100, Avg loss: 0.960
+Epoch id: 7, Training steps: 1200, Avg loss: 0.971
+Epoch id: 7, Training steps: 1300, Avg loss: 1.003
+Epoch id: 7, Training steps: 1400, Avg loss: 1.028
+Epoch id: 7, Training steps: 1500, Avg loss: 1.033
+Epoch id: 7, Training steps: 1600, Avg loss: 0.949
+Epoch id: 7, Training steps: 1700, Avg loss: 0.887
+              precision    recall  f1-score   support
+
+           0      0.294     0.344     0.317       212
+           1      0.676     0.541     0.601       490
+           2      0.222     0.293     0.253       123
+           3      0.504     0.559     0.530       245
+           4      0.333     0.356     0.344       194
+           5      0.247     0.308     0.274        65
+           6      0.369     0.245     0.294        98
+
+    accuracy                          0.437      1427
+   macro avg      0.378     0.378     0.373      1427
+weighted avg      0.463     0.437     0.446      1427
+
+Epoch id: 8, Training steps: 100, Avg loss: 1.461
+Epoch id: 8, Training steps: 200, Avg loss: 0.938
+Epoch id: 8, Training steps: 300, Avg loss: 1.009
+Epoch id: 8, Training steps: 400, Avg loss: 0.963
+Epoch id: 8, Training steps: 500, Avg loss: 0.924
+Epoch id: 8, Training steps: 600, Avg loss: 0.908
+Epoch id: 8, Training steps: 700, Avg loss: 0.901
+Epoch id: 8, Training steps: 800, Avg loss: 0.973
+Epoch id: 8, Training steps: 900, Avg loss: 0.943
+Epoch id: 8, Training steps: 1000, Avg loss: 0.894
+Epoch id: 8, Training steps: 1100, Avg loss: 0.908
+Epoch id: 8, Training steps: 1200, Avg loss: 0.928
+Epoch id: 8, Training steps: 1300, Avg loss: 0.962
+Epoch id: 8, Training steps: 1400, Avg loss: 0.963
+Epoch id: 8, Training steps: 1500, Avg loss: 0.973
+Epoch id: 8, Training steps: 1600, Avg loss: 0.892
+Epoch id: 8, Training steps: 1700, Avg loss: 0.816
+              precision    recall  f1-score   support
+
+           0      0.287     0.344     0.313       212
+           1      0.673     0.547     0.604       490
+           2      0.212     0.285     0.243       123
+           3      0.500     0.551     0.524       245
+           4      0.347     0.340     0.344       194
+           5      0.233     0.308     0.265        65
+           6      0.344     0.224     0.272        98
+
+    accuracy                          0.434      1427
+   macro avg      0.371     0.371     0.366      1427
+weighted avg      0.459     0.434     0.442      1427
+
+Epoch id: 9, Training steps: 100, Avg loss: 1.374
+Epoch id: 9, Training steps: 200, Avg loss: 0.876
+Epoch id: 9, Training steps: 300, Avg loss: 0.963
+Epoch id: 9, Training steps: 400, Avg loss: 0.895
+Epoch id: 9, Training steps: 500, Avg loss: 0.867
+Epoch id: 9, Training steps: 600, Avg loss: 0.858
+Epoch id: 9, Training steps: 700, Avg loss: 0.845
+Epoch id: 9, Training steps: 800, Avg loss: 0.922
+Epoch id: 9, Training steps: 900, Avg loss: 0.892
+Epoch id: 9, Training steps: 1000, Avg loss: 0.844
+Epoch id: 9, Training steps: 1100, Avg loss: 0.866
+Epoch id: 9, Training steps: 1200, Avg loss: 0.892
+Epoch id: 9, Training steps: 1300, Avg loss: 0.898
+Epoch id: 9, Training steps: 1400, Avg loss: 0.940
+Epoch id: 9, Training steps: 1500, Avg loss: 0.907
+Epoch id: 9, Training steps: 1600, Avg loss: 0.841
+Epoch id: 9, Training steps: 1700, Avg loss: 0.795
+              precision    recall  f1-score   support
+
+           0      0.278     0.354     0.311       212
+           1      0.673     0.547     0.604       490
+           2      0.205     0.276     0.235       123
+           3      0.518     0.522     0.520       245
+           4      0.332     0.345     0.338       194
+           5      0.235     0.292     0.260        65
+           6      0.349     0.224     0.273        98
+
+    accuracy                          0.430      1427
+   macro avg      0.370     0.366     0.363      1427
+weighted avg      0.459     0.430     0.440      1427
+
+Epoch id: 10, Training steps: 100, Avg loss: 1.288
+Epoch id: 10, Training steps: 200, Avg loss: 0.849
+Epoch id: 10, Training steps: 300, Avg loss: 0.925
+Epoch id: 10, Training steps: 400, Avg loss: 0.862
+Epoch id: 10, Training steps: 500, Avg loss: 0.838
+Epoch id: 10, Training steps: 600, Avg loss: 0.814
+Epoch id: 10, Training steps: 700, Avg loss: 0.797
+Epoch id: 10, Training steps: 800, Avg loss: 0.890
+Epoch id: 10, Training steps: 900, Avg loss: 0.876
+Epoch id: 10, Training steps: 1000, Avg loss: 0.796
+Epoch id: 10, Training steps: 1100, Avg loss: 0.830
+Epoch id: 10, Training steps: 1200, Avg loss: 0.824
+Epoch id: 10, Training steps: 1300, Avg loss: 0.871
+Epoch id: 10, Training steps: 1400, Avg loss: 0.880
+Epoch id: 10, Training steps: 1500, Avg loss: 0.878
+Epoch id: 10, Training steps: 1600, Avg loss: 0.806
+Epoch id: 10, Training steps: 1700, Avg loss: 0.739
+              precision    recall  f1-score   support
+
+           0      0.277     0.363     0.314       212
+           1      0.686     0.543     0.606       490
+           2      0.188     0.228     0.206       123
+           3      0.513     0.559     0.535       245
+           4      0.337     0.351     0.343       194
+           5      0.250     0.292     0.270        65
+           6      0.313     0.214     0.255        98
+
+    accuracy                          0.432      1427
+   macro avg      0.366     0.364     0.361      1427
+weighted avg      0.460     0.432     0.441      1427
+
+Epoch id: 11, Training steps: 100, Avg loss: 1.253
+Epoch id: 11, Training steps: 200, Avg loss: 0.794
+Epoch id: 11, Training steps: 300, Avg loss: 0.882
+Epoch id: 11, Training steps: 400, Avg loss: 0.806
+Epoch id: 11, Training steps: 500, Avg loss: 0.814
+Epoch id: 11, Training steps: 600, Avg loss: 0.777
+Epoch id: 11, Training steps: 700, Avg loss: 0.763
+Epoch id: 11, Training steps: 800, Avg loss: 0.860
+Epoch id: 11, Training steps: 900, Avg loss: 0.832
+Epoch id: 11, Training steps: 1000, Avg loss: 0.775
+Epoch id: 11, Training steps: 1100, Avg loss: 0.783
+Epoch id: 11, Training steps: 1200, Avg loss: 0.800
+Epoch id: 11, Training steps: 1300, Avg loss: 0.821
+Epoch id: 11, Training steps: 1400, Avg loss: 0.848
+Epoch id: 11, Training steps: 1500, Avg loss: 0.845
+Epoch id: 11, Training steps: 1600, Avg loss: 0.754
+Epoch id: 11, Training steps: 1700, Avg loss: 0.711
+              precision    recall  f1-score   support
+
+           0      0.277     0.368     0.316       212
+           1      0.688     0.557     0.616       490
+           2      0.195     0.252     0.220       123
+           3      0.512     0.510     0.511       245
+           4      0.345     0.351     0.348       194
+           5      0.260     0.308     0.282        65
+           6      0.338     0.245     0.284        98
+
+    accuracy                          0.434      1427
+   macro avg      0.373     0.370     0.368      1427
+weighted avg      0.464     0.434     0.445      1427
+
+Epoch id: 12, Training steps: 100, Avg loss: 1.171
+Epoch id: 12, Training steps: 200, Avg loss: 0.756
+Epoch id: 12, Training steps: 300, Avg loss: 0.845
+Epoch id: 12, Training steps: 400, Avg loss: 0.779
+Epoch id: 12, Training steps: 500, Avg loss: 0.782
+Epoch id: 12, Training steps: 600, Avg loss: 0.732
+Epoch id: 12, Training steps: 700, Avg loss: 0.701
+Epoch id: 12, Training steps: 800, Avg loss: 0.800
+Epoch id: 12, Training steps: 900, Avg loss: 0.798
+Epoch id: 12, Training steps: 1000, Avg loss: 0.734
+Epoch id: 12, Training steps: 1100, Avg loss: 0.785
+Epoch id: 12, Training steps: 1200, Avg loss: 0.784
+Epoch id: 12, Training steps: 1300, Avg loss: 0.797
+Epoch id: 12, Training steps: 1400, Avg loss: 0.809
+Epoch id: 12, Training steps: 1500, Avg loss: 0.819
+Epoch id: 12, Training steps: 1600, Avg loss: 0.724
+Epoch id: 12, Training steps: 1700, Avg loss: 0.683
+              precision    recall  f1-score   support
+
+           0      0.279     0.373     0.319       212
+           1      0.691     0.569     0.624       490
+           2      0.204     0.244     0.222       123
+           3      0.508     0.502     0.505       245
+           4      0.332     0.330     0.331       194
+           5      0.247     0.308     0.274        65
+           6      0.299     0.235     0.263        98
+
+    accuracy                          0.433      1427
+   macro avg      0.366     0.366     0.363      1427
+weighted avg      0.460     0.433     0.443      1427
+
+Epoch id: 13, Training steps: 100, Avg loss: 1.135
+Epoch id: 13, Training steps: 200, Avg loss: 0.723
+Epoch id: 13, Training steps: 300, Avg loss: 0.807
+Epoch id: 13, Training steps: 400, Avg loss: 0.758
+Epoch id: 13, Training steps: 500, Avg loss: 0.735
+Epoch id: 13, Training steps: 600, Avg loss: 0.715
+Epoch id: 13, Training steps: 700, Avg loss: 0.692
+Epoch id: 13, Training steps: 800, Avg loss: 0.798
+Epoch id: 13, Training steps: 900, Avg loss: 0.764
+Epoch id: 13, Training steps: 1000, Avg loss: 0.711
+Epoch id: 13, Training steps: 1100, Avg loss: 0.753
+Epoch id: 13, Training steps: 1200, Avg loss: 0.746
+Epoch id: 13, Training steps: 1300, Avg loss: 0.775
+Epoch id: 13, Training steps: 1400, Avg loss: 0.797
+Epoch id: 13, Training steps: 1500, Avg loss: 0.788
+Epoch id: 13, Training steps: 1600, Avg loss: 0.695
+Epoch id: 13, Training steps: 1700, Avg loss: 0.657
+              precision    recall  f1-score   support
+
+           0      0.268     0.354     0.305       212
+           1      0.670     0.571     0.617       490
+           2      0.189     0.203     0.196       123
+           3      0.519     0.514     0.516       245
+           4      0.324     0.345     0.334       194
+           5      0.254     0.277     0.265        65
+           6      0.303     0.235     0.264        98
+
+    accuracy                          0.430      1427
+   macro avg      0.361     0.357     0.357      1427
+weighted avg      0.451     0.430     0.438      1427
+
+Epoch id: 14, Training steps: 100, Avg loss: 1.085
+Epoch id: 14, Training steps: 200, Avg loss: 0.706
+Epoch id: 14, Training steps: 300, Avg loss: 0.774
+Epoch id: 14, Training steps: 400, Avg loss: 0.719
+Epoch id: 14, Training steps: 500, Avg loss: 0.713
+Epoch id: 14, Training steps: 600, Avg loss: 0.675
+Epoch id: 14, Training steps: 700, Avg loss: 0.652
+Epoch id: 14, Training steps: 800, Avg loss: 0.782
+Epoch id: 14, Training steps: 900, Avg loss: 0.745
+Epoch id: 14, Training steps: 1000, Avg loss: 0.681
+Epoch id: 14, Training steps: 1100, Avg loss: 0.715
+Epoch id: 14, Training steps: 1200, Avg loss: 0.733
+Epoch id: 14, Training steps: 1300, Avg loss: 0.748
+Epoch id: 14, Training steps: 1400, Avg loss: 0.782
+Epoch id: 14, Training steps: 1500, Avg loss: 0.770
+Epoch id: 14, Training steps: 1600, Avg loss: 0.670
+Epoch id: 14, Training steps: 1700, Avg loss: 0.623
+              precision    recall  f1-score   support
+
+           0      0.271     0.349     0.305       212
+           1      0.667     0.571     0.615       490
+           2      0.190     0.187     0.189       123
+           3      0.508     0.514     0.511       245
+           4      0.310     0.335     0.322       194
+           5      0.279     0.292     0.286        65
+           6      0.299     0.265     0.281        98
+
+    accuracy                          0.430      1427
+   macro avg      0.361     0.359     0.358      1427
+weighted avg      0.448     0.430     0.437      1427
+
+Epoch id: 15, Training steps: 100, Avg loss: 1.058
+Epoch id: 15, Training steps: 200, Avg loss: 0.684
+Epoch id: 15, Training steps: 300, Avg loss: 0.764
+Epoch id: 15, Training steps: 400, Avg loss: 0.700
+Epoch id: 15, Training steps: 500, Avg loss: 0.691
+Epoch id: 15, Training steps: 600, Avg loss: 0.661
+Epoch id: 15, Training steps: 700, Avg loss: 0.643
+Epoch id: 15, Training steps: 800, Avg loss: 0.758
+Epoch id: 15, Training steps: 900, Avg loss: 0.730
+Epoch id: 15, Training steps: 1000, Avg loss: 0.679
+Epoch id: 15, Training steps: 1100, Avg loss: 0.715
+Epoch id: 15, Training steps: 1200, Avg loss: 0.716
+Epoch id: 15, Training steps: 1300, Avg loss: 0.742
+Epoch id: 15, Training steps: 1400, Avg loss: 0.749
+Epoch id: 15, Training steps: 1500, Avg loss: 0.736
+Epoch id: 15, Training steps: 1600, Avg loss: 0.657
+Epoch id: 15, Training steps: 1700, Avg loss: 0.610
+              precision    recall  f1-score   support
+
+           0      0.273     0.330     0.299       212
+           1      0.686     0.561     0.617       490
+           2      0.180     0.179     0.180       123
+           3      0.493     0.555     0.522       245
+           4      0.309     0.356     0.331       194
+           5      0.291     0.246     0.267        65
+           6      0.298     0.286     0.292        98
+
+    accuracy                          0.432      1427
+   macro avg      0.362     0.359     0.358      1427
+weighted avg      0.452     0.432     0.439      1427
+
+Test set evaluation.
+The number of evaluation instances:  1428
+              precision    recall  f1-score   support
+
+           0      0.261     0.292     0.276       212
+           1      0.658     0.571     0.611       489
+           2      0.276     0.325     0.299       123
+           3      0.483     0.531     0.506       245
+           4      0.352     0.387     0.369       194
+           5      0.268     0.227     0.246        66
+           6      0.390     0.327     0.356        98
+
+    accuracy                          0.444      1427
+   macro avg      0.384     0.380     0.380      1427
+weighted avg      0.458     0.444     0.449      1427
+lr7e-6
+
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=5e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Epoch id: 1, Training steps: 100, Avg loss: 1.953
+Epoch id: 1, Training steps: 200, Avg loss: 1.947
+Epoch id: 1, Training steps: 300, Avg loss: 1.946
+Epoch id: 1, Training steps: 400, Avg loss: 1.942
+Epoch id: 1, Training steps: 500, Avg loss: 1.940
+Epoch id: 1, Training steps: 600, Avg loss: 1.932
+Epoch id: 1, Training steps: 700, Avg loss: 1.919
+Epoch id: 1, Training steps: 800, Avg loss: 1.925
+Epoch id: 1, Training steps: 900, Avg loss: 1.912
+Epoch id: 1, Training steps: 1000, Avg loss: 1.893
+Epoch id: 1, Training steps: 1100, Avg loss: 1.892
+Epoch id: 1, Training steps: 1200, Avg loss: 1.875
+Epoch id: 1, Training steps: 1300, Avg loss: 1.871
+Epoch id: 1, Training steps: 1400, Avg loss: 1.839
+Epoch id: 1, Training steps: 1500, Avg loss: 1.823
+Epoch id: 1, Training steps: 1600, Avg loss: 1.770
+Epoch id: 1, Training steps: 1700, Avg loss: 1.777
+              precision    recall  f1-score   support
+
+           0      0.230     0.373     0.285       212
+           1      0.451     0.639     0.529       490
+           2      0.173     0.106     0.131       123
+           3      0.457     0.065     0.114       245
+           4      0.190     0.149     0.167       194
+           5      0.129     0.062     0.083        65
+           6      0.177     0.173     0.175        98
+
+    accuracy                          0.330      1427
+   macro avg      0.258     0.224     0.212      1427
+weighted avg      0.326     0.330     0.293      1427
+
+Epoch id: 2, Training steps: 100, Avg loss: 2.635
+Epoch id: 2, Training steps: 200, Avg loss: 1.710
+Epoch id: 2, Training steps: 300, Avg loss: 1.722
+Epoch id: 2, Training steps: 400, Avg loss: 1.700
+Epoch id: 2, Training steps: 500, Avg loss: 1.667
+Epoch id: 2, Training steps: 600, Avg loss: 1.602
+Epoch id: 2, Training steps: 700, Avg loss: 1.606
+Epoch id: 2, Training steps: 800, Avg loss: 1.641
+Epoch id: 2, Training steps: 900, Avg loss: 1.608
+Epoch id: 2, Training steps: 1000, Avg loss: 1.567
+Epoch id: 2, Training steps: 1100, Avg loss: 1.537
+Epoch id: 2, Training steps: 1200, Avg loss: 1.541
+Epoch id: 2, Training steps: 1300, Avg loss: 1.574
+Epoch id: 2, Training steps: 1400, Avg loss: 1.547
+Epoch id: 2, Training steps: 1500, Avg loss: 1.533
+Epoch id: 2, Training steps: 1600, Avg loss: 1.494
+Epoch id: 2, Training steps: 1700, Avg loss: 1.483
+              precision    recall  f1-score   support
+
+           0      0.268     0.354     0.305       212
+           1      0.607     0.598     0.602       490
+           2      0.253     0.203     0.225       123
+           3      0.539     0.424     0.475       245
+           4      0.261     0.356     0.301       194
+           5      0.259     0.108     0.152        65
+           6      0.321     0.265     0.291        98
+
+    accuracy                          0.420      1427
+   macro avg      0.358     0.330     0.336      1427
+weighted avg      0.432     0.420     0.421      1427
+
+Epoch id: 3, Training steps: 100, Avg loss: 2.240
+Epoch id: 3, Training steps: 200, Avg loss: 1.426
+Epoch id: 3, Training steps: 300, Avg loss: 1.497
+Epoch id: 3, Training steps: 400, Avg loss: 1.465
+Epoch id: 3, Training steps: 500, Avg loss: 1.403
+Epoch id: 3, Training steps: 600, Avg loss: 1.369
+Epoch id: 3, Training steps: 700, Avg loss: 1.365
+Epoch id: 3, Training steps: 800, Avg loss: 1.430
+Epoch id: 3, Training steps: 900, Avg loss: 1.391
+Epoch id: 3, Training steps: 1000, Avg loss: 1.369
+Epoch id: 3, Training steps: 1100, Avg loss: 1.327
+Epoch id: 3, Training steps: 1200, Avg loss: 1.339
+Epoch id: 3, Training steps: 1300, Avg loss: 1.425
+Epoch id: 3, Training steps: 1400, Avg loss: 1.404
+Epoch id: 3, Training steps: 1500, Avg loss: 1.382
+Epoch id: 3, Training steps: 1600, Avg loss: 1.334
+Epoch id: 3, Training steps: 1700, Avg loss: 1.304
+              precision    recall  f1-score   support
+
+           0      0.269     0.363     0.309       212
+           1      0.649     0.565     0.604       490
+           2      0.226     0.228     0.227       123
+           3      0.508     0.543     0.525       245
+           4      0.321     0.392     0.353       194
+           5      0.371     0.200     0.260        65
+           6      0.446     0.255     0.325        98
+
+    accuracy                          0.441      1427
+   macro avg      0.399     0.364     0.372      1427
+weighted avg      0.461     0.441     0.445      1427
+
+Epoch id: 4, Training steps: 100, Avg loss: 2.033
+Epoch id: 4, Training steps: 200, Avg loss: 1.286
+Epoch id: 4, Training steps: 300, Avg loss: 1.370
+Epoch id: 4, Training steps: 400, Avg loss: 1.339
+Epoch id: 4, Training steps: 500, Avg loss: 1.281
+Epoch id: 4, Training steps: 600, Avg loss: 1.218
+Epoch id: 4, Training steps: 700, Avg loss: 1.242
+Epoch id: 4, Training steps: 800, Avg loss: 1.318
+Epoch id: 4, Training steps: 900, Avg loss: 1.290
+Epoch id: 4, Training steps: 1000, Avg loss: 1.260
+Epoch id: 4, Training steps: 1100, Avg loss: 1.235
+Epoch id: 4, Training steps: 1200, Avg loss: 1.233
+Epoch id: 4, Training steps: 1300, Avg loss: 1.324
+Epoch id: 4, Training steps: 1400, Avg loss: 1.313
+Epoch id: 4, Training steps: 1500, Avg loss: 1.282
+Epoch id: 4, Training steps: 1600, Avg loss: 1.257
+Epoch id: 4, Training steps: 1700, Avg loss: 1.197
+              precision    recall  f1-score   support
+
+           0      0.288     0.354     0.318       212
+           1      0.668     0.514     0.581       490
+           2      0.227     0.260     0.242       123
+           3      0.495     0.584     0.536       245
+           4      0.321     0.402     0.357       194
+           5      0.352     0.292     0.319        65
+           6      0.397     0.255     0.311        98
+
+    accuracy                          0.437      1427
+   macro avg      0.393     0.380     0.381      1427
+weighted avg      0.464     0.437     0.444      1427
+
+Epoch id: 5, Training steps: 100, Avg loss: 1.888
+Epoch id: 5, Training steps: 200, Avg loss: 1.193
+Epoch id: 5, Training steps: 300, Avg loss: 1.290
+Epoch id: 5, Training steps: 400, Avg loss: 1.251
+Epoch id: 5, Training steps: 500, Avg loss: 1.194
+Epoch id: 5, Training steps: 600, Avg loss: 1.140
+Epoch id: 5, Training steps: 700, Avg loss: 1.155
+Epoch id: 5, Training steps: 800, Avg loss: 1.238
+Epoch id: 5, Training steps: 900, Avg loss: 1.210
+Epoch id: 5, Training steps: 1000, Avg loss: 1.188
+Epoch id: 5, Training steps: 1100, Avg loss: 1.160
+Epoch id: 5, Training steps: 1200, Avg loss: 1.165
+Epoch id: 5, Training steps: 1300, Avg loss: 1.239
+Epoch id: 5, Training steps: 1400, Avg loss: 1.240
+Epoch id: 5, Training steps: 1500, Avg loss: 1.205
+Epoch id: 5, Training steps: 1600, Avg loss: 1.174
+Epoch id: 5, Training steps: 1700, Avg loss: 1.117
+              precision    recall  f1-score   support
+
+           0      0.275     0.344     0.306       212
+           1      0.665     0.502     0.572       490
+           2      0.207     0.244     0.224       123
+           3      0.486     0.571     0.525       245
+           4      0.320     0.376     0.346       194
+           5      0.362     0.323     0.341        65
+           6      0.370     0.276     0.316        98
+
+    accuracy                          0.427      1427
+   macro avg      0.384     0.377     0.376      1427
+weighted avg      0.456     0.427     0.436      1427
+
+Epoch id: 6, Training steps: 100, Avg loss: 1.785
+Epoch id: 6, Training steps: 200, Avg loss: 1.127
+Epoch id: 6, Training steps: 300, Avg loss: 1.233
+Epoch id: 6, Training steps: 400, Avg loss: 1.185
+Epoch id: 6, Training steps: 500, Avg loss: 1.119
+Epoch id: 6, Training steps: 600, Avg loss: 1.079
+Epoch id: 6, Training steps: 700, Avg loss: 1.088
+Epoch id: 6, Training steps: 800, Avg loss: 1.171
+Epoch id: 6, Training steps: 900, Avg loss: 1.153
+Epoch id: 6, Training steps: 1000, Avg loss: 1.132
+Epoch id: 6, Training steps: 1100, Avg loss: 1.099
+Epoch id: 6, Training steps: 1200, Avg loss: 1.100
+Epoch id: 6, Training steps: 1300, Avg loss: 1.183
+Epoch id: 6, Training steps: 1400, Avg loss: 1.196
+Epoch id: 6, Training steps: 1500, Avg loss: 1.169
+Epoch id: 6, Training steps: 1600, Avg loss: 1.111
+Epoch id: 6, Training steps: 1700, Avg loss: 1.044
+              precision    recall  f1-score   support
+
+           0      0.278     0.335     0.304       212
+           1      0.675     0.508     0.580       490
+           2      0.230     0.276     0.251       123
+           3      0.498     0.592     0.541       245
+           4      0.323     0.387     0.352       194
+           5      0.258     0.262     0.260        65
+           6      0.333     0.224     0.268        98
+
+    accuracy                          0.430      1427
+   macro avg      0.371     0.369     0.365      1427
+weighted avg      0.457     0.430     0.437      1427
+
+Epoch id: 7, Training steps: 100, Avg loss: 1.690
+Epoch id: 7, Training steps: 200, Avg loss: 1.081
+Epoch id: 7, Training steps: 300, Avg loss: 1.176
+Epoch id: 7, Training steps: 400, Avg loss: 1.129
+Epoch id: 7, Training steps: 500, Avg loss: 1.077
+Epoch id: 7, Training steps: 600, Avg loss: 1.041
+Epoch id: 7, Training steps: 700, Avg loss: 1.042
+Epoch id: 7, Training steps: 800, Avg loss: 1.120
+Epoch id: 7, Training steps: 900, Avg loss: 1.102
+Epoch id: 7, Training steps: 1000, Avg loss: 1.067
+Epoch id: 7, Training steps: 1100, Avg loss: 1.052
+Epoch id: 7, Training steps: 1200, Avg loss: 1.053
+Epoch id: 7, Training steps: 1300, Avg loss: 1.122
+Epoch id: 7, Training steps: 1400, Avg loss: 1.135
+Epoch id: 7, Training steps: 1500, Avg loss: 1.121
+Epoch id: 7, Training steps: 1600, Avg loss: 1.065
+Epoch id: 7, Training steps: 1700, Avg loss: 0.983
+              precision    recall  f1-score   support
+
+           0      0.282     0.344     0.310       212
+           1      0.686     0.527     0.596       490
+           2      0.225     0.309     0.260       123
+           3      0.497     0.600     0.543       245
+           4      0.328     0.335     0.332       194
+           5      0.290     0.277     0.283        65
+           6      0.313     0.214     0.255        98
+
+    accuracy                          0.434      1427
+   macro avg      0.375     0.372     0.368      1427
+weighted avg      0.462     0.434     0.442      1427
+
+Epoch id: 8, Training steps: 100, Avg loss: 1.625
+Epoch id: 8, Training steps: 200, Avg loss: 1.038
+Epoch id: 8, Training steps: 300, Avg loss: 1.109
+Epoch id: 8, Training steps: 400, Avg loss: 1.073
+Epoch id: 8, Training steps: 500, Avg loss: 1.028
+Epoch id: 8, Training steps: 600, Avg loss: 0.988
+Epoch id: 8, Training steps: 700, Avg loss: 1.003
+Epoch id: 8, Training steps: 800, Avg loss: 1.072
+Epoch id: 8, Training steps: 900, Avg loss: 1.063
+Epoch id: 8, Training steps: 1000, Avg loss: 1.011
+Epoch id: 8, Training steps: 1100, Avg loss: 1.005
+Epoch id: 8, Training steps: 1200, Avg loss: 1.018
+Epoch id: 8, Training steps: 1300, Avg loss: 1.071
+Epoch id: 8, Training steps: 1400, Avg loss: 1.074
+Epoch id: 8, Training steps: 1500, Avg loss: 1.067
+Epoch id: 8, Training steps: 1600, Avg loss: 1.010
+Epoch id: 8, Training steps: 1700, Avg loss: 0.921
+              precision    recall  f1-score   support
+
+           0      0.271     0.335     0.300       212
+           1      0.668     0.537     0.595       490
+           2      0.219     0.301     0.253       123
+           3      0.500     0.600     0.545       245
+           4      0.353     0.335     0.344       194
+           5      0.290     0.277     0.283        65
+           6      0.355     0.224     0.275        98
+
+    accuracy                          0.437      1427
+   macro avg      0.379     0.373     0.371      1427
+weighted avg      0.460     0.437     0.443      1427
+
+Epoch id: 9, Training steps: 100, Avg loss: 1.555
+Epoch id: 9, Training steps: 200, Avg loss: 0.990
+Epoch id: 9, Training steps: 300, Avg loss: 1.078
+Epoch id: 9, Training steps: 400, Avg loss: 1.011
+Epoch id: 9, Training steps: 500, Avg loss: 0.982
+Epoch id: 9, Training steps: 600, Avg loss: 0.953
+Epoch id: 9, Training steps: 700, Avg loss: 0.964
+Epoch id: 9, Training steps: 800, Avg loss: 1.020
+Epoch id: 9, Training steps: 900, Avg loss: 1.020
+Epoch id: 9, Training steps: 1000, Avg loss: 0.972
+Epoch id: 9, Training steps: 1100, Avg loss: 0.972
+Epoch id: 9, Training steps: 1200, Avg loss: 0.983
+Epoch id: 9, Training steps: 1300, Avg loss: 1.020
+Epoch id: 9, Training steps: 1400, Avg loss: 1.056
+Epoch id: 9, Training steps: 1500, Avg loss: 1.019
+Epoch id: 9, Training steps: 1600, Avg loss: 0.967
+Epoch id: 9, Training steps: 1700, Avg loss: 0.908
+              precision    recall  f1-score   support
+
+           0      0.284     0.349     0.313       212
+           1      0.672     0.527     0.590       490
+           2      0.213     0.293     0.247       123
+           3      0.502     0.588     0.541       245
+           4      0.340     0.330     0.335       194
+           5      0.247     0.277     0.261        65
+           6      0.338     0.224     0.270        98
+
+    accuracy                          0.432      1427
+   macro avg      0.371     0.370     0.365      1427
+weighted avg      0.458     0.432     0.439      1427
+
+Epoch id: 10, Training steps: 100, Avg loss: 1.478
+Epoch id: 10, Training steps: 200, Avg loss: 0.965
+Epoch id: 10, Training steps: 300, Avg loss: 1.040
+Epoch id: 10, Training steps: 400, Avg loss: 0.977
+Epoch id: 10, Training steps: 500, Avg loss: 0.937
+Epoch id: 10, Training steps: 600, Avg loss: 0.922
+Epoch id: 10, Training steps: 700, Avg loss: 0.928
+Epoch id: 10, Training steps: 800, Avg loss: 0.993
+Epoch id: 10, Training steps: 900, Avg loss: 0.999
+Epoch id: 10, Training steps: 1000, Avg loss: 0.926
+Epoch id: 10, Training steps: 1100, Avg loss: 0.939
+Epoch id: 10, Training steps: 1200, Avg loss: 0.928
+Epoch id: 10, Training steps: 1300, Avg loss: 0.994
+Epoch id: 10, Training steps: 1400, Avg loss: 1.014
+Epoch id: 10, Training steps: 1500, Avg loss: 0.997
+Epoch id: 10, Training steps: 1600, Avg loss: 0.945
+Epoch id: 10, Training steps: 1700, Avg loss: 0.859
+              precision    recall  f1-score   support
+
+           0      0.288     0.373     0.325       212
+           1      0.670     0.522     0.587       490
+           2      0.217     0.276     0.243       123
+           3      0.491     0.588     0.535       245
+           4      0.362     0.351     0.356       194
+           5      0.265     0.277     0.271        65
+           6      0.323     0.214     0.258        98
+
+    accuracy                          0.434      1427
+   macro avg      0.374     0.372     0.368      1427
+weighted avg      0.459     0.434     0.441      1427
+
+Epoch id: 11, Training steps: 100, Avg loss: 1.442
+Epoch id: 11, Training steps: 200, Avg loss: 0.913
+Epoch id: 11, Training steps: 300, Avg loss: 1.008
+Epoch id: 11, Training steps: 400, Avg loss: 0.926
+Epoch id: 11, Training steps: 500, Avg loss: 0.919
+Epoch id: 11, Training steps: 600, Avg loss: 0.884
+Epoch id: 11, Training steps: 700, Avg loss: 0.893
+Epoch id: 11, Training steps: 800, Avg loss: 0.965
+Epoch id: 11, Training steps: 900, Avg loss: 0.974
+Epoch id: 11, Training steps: 1000, Avg loss: 0.899
+Epoch id: 11, Training steps: 1100, Avg loss: 0.908
+Epoch id: 11, Training steps: 1200, Avg loss: 0.904
+Epoch id: 11, Training steps: 1300, Avg loss: 0.952
+Epoch id: 11, Training steps: 1400, Avg loss: 0.981
+Epoch id: 11, Training steps: 1500, Avg loss: 0.968
+Epoch id: 11, Training steps: 1600, Avg loss: 0.901
+Epoch id: 11, Training steps: 1700, Avg loss: 0.833
+              precision    recall  f1-score   support
+
+           0      0.286     0.363     0.320       212
+           1      0.674     0.533     0.595       490
+           2      0.216     0.285     0.246       123
+           3      0.495     0.580     0.534       245
+           4      0.361     0.340     0.350       194
+           5      0.250     0.277     0.263        65
+           6      0.328     0.224     0.267        98
+
+    accuracy                          0.435      1427
+   macro avg      0.373     0.372     0.368      1427
+weighted avg      0.461     0.435     0.443      1427
+
+Epoch id: 12, Training steps: 100, Avg loss: 1.382
+Epoch id: 12, Training steps: 200, Avg loss: 0.880
+Epoch id: 12, Training steps: 300, Avg loss: 0.973
+Epoch id: 12, Training steps: 400, Avg loss: 0.901
+Epoch id: 12, Training steps: 500, Avg loss: 0.899
+Epoch id: 12, Training steps: 600, Avg loss: 0.852
+Epoch id: 12, Training steps: 700, Avg loss: 0.855
+Epoch id: 12, Training steps: 800, Avg loss: 0.914
+Epoch id: 12, Training steps: 900, Avg loss: 0.938
+Epoch id: 12, Training steps: 1000, Avg loss: 0.864
+Epoch id: 12, Training steps: 1100, Avg loss: 0.905
+Epoch id: 12, Training steps: 1200, Avg loss: 0.890
+Epoch id: 12, Training steps: 1300, Avg loss: 0.933
+Epoch id: 12, Training steps: 1400, Avg loss: 0.944
+Epoch id: 12, Training steps: 1500, Avg loss: 0.948
+Epoch id: 12, Training steps: 1600, Avg loss: 0.876
+Epoch id: 12, Training steps: 1700, Avg loss: 0.814
+              precision    recall  f1-score   support
+
+           0      0.294     0.392     0.336       212
+           1      0.675     0.539     0.599       490
+           2      0.216     0.268     0.239       123
+           3      0.498     0.571     0.532       245
+           4      0.358     0.325     0.341       194
+           5      0.240     0.277     0.257        65
+           6      0.319     0.224     0.263        98
+
+    accuracy                          0.437      1427
+   macro avg      0.371     0.371     0.367      1427
+weighted avg      0.461     0.437     0.444      1427
+
+Epoch id: 13, Training steps: 100, Avg loss: 1.356
+Epoch id: 13, Training steps: 200, Avg loss: 0.868
+Epoch id: 13, Training steps: 300, Avg loss: 0.951
+Epoch id: 13, Training steps: 400, Avg loss: 0.882
+Epoch id: 13, Training steps: 500, Avg loss: 0.869
+Epoch id: 13, Training steps: 600, Avg loss: 0.832
+Epoch id: 13, Training steps: 700, Avg loss: 0.838
+Epoch id: 13, Training steps: 800, Avg loss: 0.911
+Epoch id: 13, Training steps: 900, Avg loss: 0.911
+Epoch id: 13, Training steps: 1000, Avg loss: 0.841
+Epoch id: 13, Training steps: 1100, Avg loss: 0.870
+Epoch id: 13, Training steps: 1200, Avg loss: 0.868
+Epoch id: 13, Training steps: 1300, Avg loss: 0.909
+Epoch id: 13, Training steps: 1400, Avg loss: 0.935
+Epoch id: 13, Training steps: 1500, Avg loss: 0.929
+Epoch id: 13, Training steps: 1600, Avg loss: 0.854
+Epoch id: 13, Training steps: 1700, Avg loss: 0.798
+              precision    recall  f1-score   support
+
+           0      0.306     0.392     0.344       212
+           1      0.677     0.565     0.616       490
+           2      0.214     0.244     0.228       123
+           3      0.505     0.576     0.538       245
+           4      0.351     0.340     0.346       194
+           5      0.236     0.262     0.248        65
+           6      0.324     0.224     0.265        98
+
+    accuracy                          0.446      1427
+   macro avg      0.373     0.372     0.369      1427
+weighted avg      0.464     0.446     0.451      1427
+
+Epoch id: 14, Training steps: 100, Avg loss: 1.315
+Epoch id: 14, Training steps: 200, Avg loss: 0.844
+Epoch id: 14, Training steps: 300, Avg loss: 0.921
+Epoch id: 14, Training steps: 400, Avg loss: 0.846
+Epoch id: 14, Training steps: 500, Avg loss: 0.846
+Epoch id: 14, Training steps: 600, Avg loss: 0.815
+Epoch id: 14, Training steps: 700, Avg loss: 0.813
+Epoch id: 14, Training steps: 800, Avg loss: 0.895
+Epoch id: 14, Training steps: 900, Avg loss: 0.896
+Epoch id: 14, Training steps: 1000, Avg loss: 0.820
+Epoch id: 14, Training steps: 1100, Avg loss: 0.844
+Epoch id: 14, Training steps: 1200, Avg loss: 0.850
+Epoch id: 14, Training steps: 1300, Avg loss: 0.899
+Epoch id: 14, Training steps: 1400, Avg loss: 0.923
+Epoch id: 14, Training steps: 1500, Avg loss: 0.910
+Epoch id: 14, Training steps: 1600, Avg loss: 0.832
+Epoch id: 14, Training steps: 1700, Avg loss: 0.756
+              precision    recall  f1-score   support
+
+           0      0.307     0.377     0.338       212
+           1      0.679     0.565     0.617       490
+           2      0.211     0.244     0.226       123
+           3      0.514     0.580     0.545       245
+           4      0.343     0.351     0.347       194
+           5      0.254     0.262     0.258        65
+           6      0.320     0.245     0.277        98
+
+    accuracy                          0.447      1427
+   macro avg      0.375     0.375     0.373      1427
+weighted avg      0.465     0.447     0.453      1427
+
+Epoch id: 15, Training steps: 100, Avg loss: 1.284
+Epoch id: 15, Training steps: 200, Avg loss: 0.826
+Epoch id: 15, Training steps: 300, Avg loss: 0.909
+Epoch id: 15, Training steps: 400, Avg loss: 0.832
+Epoch id: 15, Training steps: 500, Avg loss: 0.830
+Epoch id: 15, Training steps: 600, Avg loss: 0.795
+Epoch id: 15, Training steps: 700, Avg loss: 0.800
+Epoch id: 15, Training steps: 800, Avg loss: 0.874
+Epoch id: 15, Training steps: 900, Avg loss: 0.887
+Epoch id: 15, Training steps: 1000, Avg loss: 0.816
+Epoch id: 15, Training steps: 1100, Avg loss: 0.841
+Epoch id: 15, Training steps: 1200, Avg loss: 0.834
+Epoch id: 15, Training steps: 1300, Avg loss: 0.877
+Epoch id: 15, Training steps: 1400, Avg loss: 0.902
+Epoch id: 15, Training steps: 1500, Avg loss: 0.880
+Epoch id: 15, Training steps: 1600, Avg loss: 0.822
+Epoch id: 15, Training steps: 1700, Avg loss: 0.744
+              precision    recall  f1-score   support
+
+           0      0.312     0.368     0.338       212
+           1      0.676     0.549     0.606       490
+           2      0.211     0.228     0.219       123
+           3      0.498     0.580     0.536       245
+           4      0.332     0.376     0.353       194
+           5      0.245     0.200     0.220        65
+           6      0.307     0.276     0.290        98
+
+    accuracy                          0.441      1427
+   macro avg      0.369     0.368     0.366      1427
+weighted avg      0.459     0.441     0.447      1427
+
+Test set evaluation.
+The number of evaluation instances:  1428
+              precision    recall  f1-score   support
+
+           0      0.250     0.288     0.268       212
+           1      0.659     0.573     0.613       489
+           2      0.223     0.252     0.237       123
+           3      0.491     0.531     0.510       245
+           4      0.364     0.402     0.382       194
+           5      0.340     0.273     0.303        66
+           6      0.356     0.316     0.335        98
+
+    accuracy                          0.441      1427
+   macro avg      0.383     0.376     0.378      1427
+weighted avg      0.456     0.441     0.447      1427
+lr5e-6
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=4e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Epoch id: 1, Training steps: 100, Avg loss: 1.953
+Epoch id: 1, Training steps: 200, Avg loss: 1.947
+Epoch id: 1, Training steps: 300, Avg loss: 1.946
+Epoch id: 1, Training steps: 400, Avg loss: 1.943
+Epoch id: 1, Training steps: 500, Avg loss: 1.941
+Epoch id: 1, Training steps: 600, Avg loss: 1.935
+Epoch id: 1, Training steps: 700, Avg loss: 1.924
+Epoch id: 1, Training steps: 800, Avg loss: 1.930
+Epoch id: 1, Training steps: 900, Avg loss: 1.919
+Epoch id: 1, Training steps: 1000, Avg loss: 1.904
+Epoch id: 1, Training steps: 1100, Avg loss: 1.905
+Epoch id: 1, Training steps: 1200, Avg loss: 1.894
+Epoch id: 1, Training steps: 1300, Avg loss: 1.891
+Epoch id: 1, Training steps: 1400, Avg loss: 1.866
+Epoch id: 1, Training steps: 1500, Avg loss: 1.857
+Epoch id: 1, Training steps: 1600, Avg loss: 1.818
+Epoch id: 1, Training steps: 1700, Avg loss: 1.816
+              precision    recall  f1-score   support
+
+           0      0.217     0.453     0.294       212
+           1      0.429     0.565     0.488       490
+           2      0.156     0.122     0.137       123
+           3      0.373     0.102     0.160       245
+           4      0.202     0.093     0.127       194
+           5      0.162     0.169     0.165        65
+           6      0.100     0.020     0.034        98
+
+    accuracy                          0.311      1427
+   macro avg      0.234     0.218     0.201      1427
+weighted avg      0.299     0.311     0.278      1427
+
+Epoch id: 2, Training steps: 100, Avg loss: 2.691
+Epoch id: 2, Training steps: 200, Avg loss: 1.753
+Epoch id: 2, Training steps: 300, Avg loss: 1.758
+Epoch id: 2, Training steps: 400, Avg loss: 1.734
+Epoch id: 2, Training steps: 500, Avg loss: 1.711
+Epoch id: 2, Training steps: 600, Avg loss: 1.655
+Epoch id: 2, Training steps: 700, Avg loss: 1.654
+Epoch id: 2, Training steps: 800, Avg loss: 1.688
+Epoch id: 2, Training steps: 900, Avg loss: 1.652
+Epoch id: 2, Training steps: 1000, Avg loss: 1.619
+Epoch id: 2, Training steps: 1100, Avg loss: 1.598
+Epoch id: 2, Training steps: 1200, Avg loss: 1.593
+Epoch id: 2, Training steps: 1300, Avg loss: 1.624
+Epoch id: 2, Training steps: 1400, Avg loss: 1.590
+Epoch id: 2, Training steps: 1500, Avg loss: 1.581
+Epoch id: 2, Training steps: 1600, Avg loss: 1.540
+Epoch id: 2, Training steps: 1700, Avg loss: 1.550
+              precision    recall  f1-score   support
+
+           0      0.271     0.335     0.300       212
+           1      0.581     0.653     0.615       490
+           2      0.274     0.187     0.222       123
+           3      0.520     0.318     0.395       245
+           4      0.227     0.314     0.263       194
+           5      0.222     0.062     0.096        65
+           6      0.280     0.265     0.272        98
+
+    accuracy                          0.409      1427
+   macro avg      0.339     0.305     0.309      1427
+weighted avg      0.413     0.409     0.401      1427
+
+Epoch id: 3, Training steps: 100, Avg loss: 2.326
+Epoch id: 3, Training steps: 200, Avg loss: 1.479
+Epoch id: 3, Training steps: 300, Avg loss: 1.548
+Epoch id: 3, Training steps: 400, Avg loss: 1.514
+Epoch id: 3, Training steps: 500, Avg loss: 1.447
+Epoch id: 3, Training steps: 600, Avg loss: 1.431
+Epoch id: 3, Training steps: 700, Avg loss: 1.428
+Epoch id: 3, Training steps: 800, Avg loss: 1.485
+Epoch id: 3, Training steps: 900, Avg loss: 1.458
+Epoch id: 3, Training steps: 1000, Avg loss: 1.433
+Epoch id: 3, Training steps: 1100, Avg loss: 1.386
+Epoch id: 3, Training steps: 1200, Avg loss: 1.400
+Epoch id: 3, Training steps: 1300, Avg loss: 1.477
+Epoch id: 3, Training steps: 1400, Avg loss: 1.451
+Epoch id: 3, Training steps: 1500, Avg loss: 1.439
+Epoch id: 3, Training steps: 1600, Avg loss: 1.384
+Epoch id: 3, Training steps: 1700, Avg loss: 1.369
+              precision    recall  f1-score   support
+
+           0      0.295     0.396     0.338       212
+           1      0.617     0.594     0.605       490
+           2      0.231     0.220     0.225       123
+           3      0.547     0.502     0.523       245
+           4      0.296     0.371     0.330       194
+           5      0.321     0.138     0.194        65
+           6      0.421     0.245     0.310        98
+
+    accuracy                          0.441      1427
+   macro avg      0.390     0.352     0.361      1427
+weighted avg      0.453     0.441     0.442      1427
+
+Epoch id: 4, Training steps: 100, Avg loss: 2.121
+Epoch id: 4, Training steps: 200, Avg loss: 1.340
+Epoch id: 4, Training steps: 300, Avg loss: 1.423
+Epoch id: 4, Training steps: 400, Avg loss: 1.387
+Epoch id: 4, Training steps: 500, Avg loss: 1.332
+Epoch id: 4, Training steps: 600, Avg loss: 1.283
+Epoch id: 4, Training steps: 700, Avg loss: 1.305
+Epoch id: 4, Training steps: 800, Avg loss: 1.380
+Epoch id: 4, Training steps: 900, Avg loss: 1.352
+Epoch id: 4, Training steps: 1000, Avg loss: 1.317
+Epoch id: 4, Training steps: 1100, Avg loss: 1.283
+Epoch id: 4, Training steps: 1200, Avg loss: 1.290
+Epoch id: 4, Training steps: 1300, Avg loss: 1.381
+Epoch id: 4, Training steps: 1400, Avg loss: 1.362
+Epoch id: 4, Training steps: 1500, Avg loss: 1.337
+Epoch id: 4, Training steps: 1600, Avg loss: 1.317
+Epoch id: 4, Training steps: 1700, Avg loss: 1.265
+              precision    recall  f1-score   support
+
+           0      0.304     0.373     0.335       212
+           1      0.639     0.573     0.604       490
+           2      0.238     0.244     0.241       123
+           3      0.513     0.547     0.530       245
+           4      0.321     0.397     0.355       194
+           5      0.383     0.277     0.321        65
+           6      0.415     0.224     0.291        98
+
+    accuracy                          0.449      1427
+   macro avg      0.402     0.376     0.382      1427
+weighted avg      0.463     0.449     0.452      1427
+
+Epoch id: 5, Training steps: 100, Avg loss: 1.976
+Epoch id: 5, Training steps: 200, Avg loss: 1.252
+Epoch id: 5, Training steps: 300, Avg loss: 1.347
+Epoch id: 5, Training steps: 400, Avg loss: 1.308
+Epoch id: 5, Training steps: 500, Avg loss: 1.248
+Epoch id: 5, Training steps: 600, Avg loss: 1.201
+Epoch id: 5, Training steps: 700, Avg loss: 1.218
+Epoch id: 5, Training steps: 800, Avg loss: 1.299
+Epoch id: 5, Training steps: 900, Avg loss: 1.275
+Epoch id: 5, Training steps: 1000, Avg loss: 1.251
+Epoch id: 5, Training steps: 1100, Avg loss: 1.212
+Epoch id: 5, Training steps: 1200, Avg loss: 1.223
+Epoch id: 5, Training steps: 1300, Avg loss: 1.299
+Epoch id: 5, Training steps: 1400, Avg loss: 1.293
+Epoch id: 5, Training steps: 1500, Avg loss: 1.269
+Epoch id: 5, Training steps: 1600, Avg loss: 1.240
+Epoch id: 5, Training steps: 1700, Avg loss: 1.188
+              precision    recall  f1-score   support
+
+           0      0.280     0.358     0.315       212
+           1      0.655     0.569     0.609       490
+           2      0.202     0.211     0.206       123
+           3      0.517     0.563     0.539       245
+           4      0.339     0.387     0.361       194
+           5      0.333     0.277     0.303        65
+           6      0.424     0.255     0.318        98
+
+    accuracy                          0.446      1427
+   macro avg      0.393     0.374     0.379      1427
+weighted avg      0.463     0.446     0.451      1427
+
+Epoch id: 6, Training steps: 100, Avg loss: 1.886
+Epoch id: 6, Training steps: 200, Avg loss: 1.187
+Epoch id: 6, Training steps: 300, Avg loss: 1.298
+Epoch id: 6, Training steps: 400, Avg loss: 1.243
+Epoch id: 6, Training steps: 500, Avg loss: 1.172
+Epoch id: 6, Training steps: 600, Avg loss: 1.135
+Epoch id: 6, Training steps: 700, Avg loss: 1.149
+Epoch id: 6, Training steps: 800, Avg loss: 1.241
+Epoch id: 6, Training steps: 900, Avg loss: 1.212
+Epoch id: 6, Training steps: 1000, Avg loss: 1.202
+Epoch id: 6, Training steps: 1100, Avg loss: 1.155
+Epoch id: 6, Training steps: 1200, Avg loss: 1.161
+Epoch id: 6, Training steps: 1300, Avg loss: 1.253
+Epoch id: 6, Training steps: 1400, Avg loss: 1.256
+Epoch id: 6, Training steps: 1500, Avg loss: 1.236
+Epoch id: 6, Training steps: 1600, Avg loss: 1.183
+Epoch id: 6, Training steps: 1700, Avg loss: 1.114
+              precision    recall  f1-score   support
+
+           0      0.293     0.358     0.323       212
+           1      0.649     0.559     0.601       490
+           2      0.210     0.211     0.211       123
+           3      0.515     0.563     0.538       245
+           4      0.320     0.381     0.348       194
+           5      0.286     0.277     0.281        65
+           6      0.400     0.245     0.304        98
+
+    accuracy                          0.441      1427
+   macro avg      0.382     0.371     0.372      1427
+weighted avg      0.457     0.441     0.446      1427
+
+Epoch id: 7, Training steps: 100, Avg loss: 1.791
+Epoch id: 7, Training steps: 200, Avg loss: 1.146
+Epoch id: 7, Training steps: 300, Avg loss: 1.248
+Epoch id: 7, Training steps: 400, Avg loss: 1.192
+Epoch id: 7, Training steps: 500, Avg loss: 1.132
+Epoch id: 7, Training steps: 600, Avg loss: 1.095
+Epoch id: 7, Training steps: 700, Avg loss: 1.105
+Epoch id: 7, Training steps: 800, Avg loss: 1.196
+Epoch id: 7, Training steps: 900, Avg loss: 1.174
+Epoch id: 7, Training steps: 1000, Avg loss: 1.140
+Epoch id: 7, Training steps: 1100, Avg loss: 1.111
+Epoch id: 7, Training steps: 1200, Avg loss: 1.110
+Epoch id: 7, Training steps: 1300, Avg loss: 1.196
+Epoch id: 7, Training steps: 1400, Avg loss: 1.204
+Epoch id: 7, Training steps: 1500, Avg loss: 1.187
+Epoch id: 7, Training steps: 1600, Avg loss: 1.146
+Epoch id: 7, Training steps: 1700, Avg loss: 1.064
+              precision    recall  f1-score   support
+
+           0      0.300     0.349     0.322       212
+           1      0.644     0.561     0.600       490
+           2      0.239     0.276     0.257       123
+           3      0.491     0.567     0.527       245
+           4      0.333     0.335     0.334       194
+           5      0.261     0.277     0.269        65
+           6      0.375     0.245     0.296        98
+
+    accuracy                          0.441      1427
+   macro avg      0.378     0.373     0.372      1427
+weighted avg      0.454     0.441     0.444      1427
+
+Epoch id: 8, Training steps: 100, Avg loss: 1.733
+Epoch id: 8, Training steps: 200, Avg loss: 1.098
+Epoch id: 8, Training steps: 300, Avg loss: 1.185
+Epoch id: 8, Training steps: 400, Avg loss: 1.141
+Epoch id: 8, Training steps: 500, Avg loss: 1.093
+Epoch id: 8, Training steps: 600, Avg loss: 1.043
+Epoch id: 8, Training steps: 700, Avg loss: 1.073
+Epoch id: 8, Training steps: 800, Avg loss: 1.155
+Epoch id: 8, Training steps: 900, Avg loss: 1.140
+Epoch id: 8, Training steps: 1000, Avg loss: 1.090
+Epoch id: 8, Training steps: 1100, Avg loss: 1.068
+Epoch id: 8, Training steps: 1200, Avg loss: 1.081
+Epoch id: 8, Training steps: 1300, Avg loss: 1.147
+Epoch id: 8, Training steps: 1400, Avg loss: 1.150
+Epoch id: 8, Training steps: 1500, Avg loss: 1.134
+Epoch id: 8, Training steps: 1600, Avg loss: 1.095
+Epoch id: 8, Training steps: 1700, Avg loss: 1.003
+              precision    recall  f1-score   support
+
+           0      0.293     0.363     0.324       212
+           1      0.646     0.561     0.600       490
+           2      0.241     0.285     0.261       123
+           3      0.498     0.559     0.527       245
+           4      0.352     0.351     0.351       194
+           5      0.225     0.246     0.235        65
+           6      0.370     0.204     0.263        98
+
+    accuracy                          0.440      1427
+   macro avg      0.375     0.367     0.366      1427
+weighted avg      0.455     0.440     0.444      1427
+
+Epoch id: 9, Training steps: 100, Avg loss: 1.672
+Epoch id: 9, Training steps: 200, Avg loss: 1.054
+Epoch id: 9, Training steps: 300, Avg loss: 1.157
+Epoch id: 9, Training steps: 400, Avg loss: 1.087
+Epoch id: 9, Training steps: 500, Avg loss: 1.051
+Epoch id: 9, Training steps: 600, Avg loss: 1.017
+Epoch id: 9, Training steps: 700, Avg loss: 1.035
+Epoch id: 9, Training steps: 800, Avg loss: 1.099
+Epoch id: 9, Training steps: 900, Avg loss: 1.090
+Epoch id: 9, Training steps: 1000, Avg loss: 1.062
+Epoch id: 9, Training steps: 1100, Avg loss: 1.042
+Epoch id: 9, Training steps: 1200, Avg loss: 1.055
+Epoch id: 9, Training steps: 1300, Avg loss: 1.106
+Epoch id: 9, Training steps: 1400, Avg loss: 1.130
+Epoch id: 9, Training steps: 1500, Avg loss: 1.093
+Epoch id: 9, Training steps: 1600, Avg loss: 1.053
+Epoch id: 9, Training steps: 1700, Avg loss: 0.991
+              precision    recall  f1-score   support
+
+           0      0.284     0.349     0.313       212
+           1      0.657     0.537     0.591       490
+           2      0.240     0.301     0.267       123
+           3      0.497     0.584     0.537       245
+           4      0.357     0.340     0.348       194
+           5      0.240     0.277     0.257        65
+           6      0.328     0.214     0.259        98
+
+    accuracy                          0.436      1427
+   macro avg      0.372     0.372     0.367      1427
+weighted avg      0.456     0.436     0.441      1427
+
+Epoch id: 10, Training steps: 100, Avg loss: 1.606
+Epoch id: 10, Training steps: 200, Avg loss: 1.024
+Epoch id: 10, Training steps: 300, Avg loss: 1.130
+Epoch id: 10, Training steps: 400, Avg loss: 1.050
+Epoch id: 10, Training steps: 500, Avg loss: 1.003
+Epoch id: 10, Training steps: 600, Avg loss: 0.982
+Epoch id: 10, Training steps: 700, Avg loss: 1.004
+Epoch id: 10, Training steps: 800, Avg loss: 1.071
+Epoch id: 10, Training steps: 900, Avg loss: 1.084
+Epoch id: 10, Training steps: 1000, Avg loss: 1.023
+Epoch id: 10, Training steps: 1100, Avg loss: 1.001
+Epoch id: 10, Training steps: 1200, Avg loss: 0.997
+Epoch id: 10, Training steps: 1300, Avg loss: 1.073
+Epoch id: 10, Training steps: 1400, Avg loss: 1.090
+Epoch id: 10, Training steps: 1500, Avg loss: 1.078
+Epoch id: 10, Training steps: 1600, Avg loss: 1.028
+Epoch id: 10, Training steps: 1700, Avg loss: 0.942
+              precision    recall  f1-score   support
+
+           0      0.289     0.363     0.322       212
+           1      0.662     0.543     0.596       490
+           2      0.259     0.293     0.275       123
+           3      0.488     0.576     0.528       245
+           4      0.348     0.335     0.341       194
+           5      0.234     0.277     0.254        65
+           6      0.313     0.214     0.255        98
+
+    accuracy                          0.437      1427
+   macro avg      0.370     0.372     0.367      1427
+weighted avg      0.456     0.437     0.442      1427
+
+Epoch id: 11, Training steps: 100, Avg loss: 1.573
+Epoch id: 11, Training steps: 200, Avg loss: 0.979
+Epoch id: 11, Training steps: 300, Avg loss: 1.096
+Epoch id: 11, Training steps: 400, Avg loss: 1.008
+Epoch id: 11, Training steps: 500, Avg loss: 0.986
+Epoch id: 11, Training steps: 600, Avg loss: 0.952
+Epoch id: 11, Training steps: 700, Avg loss: 0.971
+Epoch id: 11, Training steps: 800, Avg loss: 1.042
+Epoch id: 11, Training steps: 900, Avg loss: 1.053
+Epoch id: 11, Training steps: 1000, Avg loss: 0.997
+Epoch id: 11, Training steps: 1100, Avg loss: 0.978
+Epoch id: 11, Training steps: 1200, Avg loss: 0.985
+Epoch id: 11, Training steps: 1300, Avg loss: 1.029
+Epoch id: 11, Training steps: 1400, Avg loss: 1.062
+Epoch id: 11, Training steps: 1500, Avg loss: 1.043
+Epoch id: 11, Training steps: 1600, Avg loss: 0.990
+Epoch id: 11, Training steps: 1700, Avg loss: 0.921
+              precision    recall  f1-score   support
+
+           0      0.286     0.373     0.324       212
+           1      0.666     0.541     0.597       490
+           2      0.243     0.293     0.266       123
+           3      0.485     0.576     0.526       245
+           4      0.344     0.320     0.332       194
+           5      0.243     0.262     0.252        65
+           6      0.344     0.224     0.272        98
+
+    accuracy                          0.436      1427
+   macro avg      0.373     0.370     0.367      1427
+weighted avg      0.457     0.436     0.441      1427
+
+Epoch id: 12, Training steps: 100, Avg loss: 1.524
+Epoch id: 12, Training steps: 200, Avg loss: 0.947
+Epoch id: 12, Training steps: 300, Avg loss: 1.070
+Epoch id: 12, Training steps: 400, Avg loss: 0.986
+Epoch id: 12, Training steps: 500, Avg loss: 0.970
+Epoch id: 12, Training steps: 600, Avg loss: 0.924
+Epoch id: 12, Training steps: 700, Avg loss: 0.935
+Epoch id: 12, Training steps: 800, Avg loss: 1.002
+Epoch id: 12, Training steps: 900, Avg loss: 1.019
+Epoch id: 12, Training steps: 1000, Avg loss: 0.968
+Epoch id: 12, Training steps: 1100, Avg loss: 0.970
+Epoch id: 12, Training steps: 1200, Avg loss: 0.970
+Epoch id: 12, Training steps: 1300, Avg loss: 1.018
+Epoch id: 12, Training steps: 1400, Avg loss: 1.033
+Epoch id: 12, Training steps: 1500, Avg loss: 1.029
+Epoch id: 12, Training steps: 1600, Avg loss: 0.972
+Epoch id: 12, Training steps: 1700, Avg loss: 0.895
+              precision    recall  f1-score   support
+
+           0      0.285     0.368     0.321       212
+           1      0.661     0.545     0.597       490
+           2      0.236     0.285     0.258       123
+           3      0.486     0.551     0.516       245
+           4      0.357     0.314     0.334       194
+           5      0.217     0.277     0.243        65
+           6      0.319     0.224     0.263        98
+
+    accuracy                          0.432      1427
+   macro avg      0.366     0.366     0.362      1427
+weighted avg      0.453     0.432     0.438      1427
+
+Epoch id: 13, Training steps: 100, Avg loss: 1.490
+Epoch id: 13, Training steps: 200, Avg loss: 0.944
+Epoch id: 13, Training steps: 300, Avg loss: 1.039
+Epoch id: 13, Training steps: 400, Avg loss: 0.963
+Epoch id: 13, Training steps: 500, Avg loss: 0.941
+Epoch id: 13, Training steps: 600, Avg loss: 0.901
+Epoch id: 13, Training steps: 700, Avg loss: 0.919
+Epoch id: 13, Training steps: 800, Avg loss: 0.993
+Epoch id: 13, Training steps: 900, Avg loss: 1.000
+Epoch id: 13, Training steps: 1000, Avg loss: 0.941
+Epoch id: 13, Training steps: 1100, Avg loss: 0.942
+Epoch id: 13, Training steps: 1200, Avg loss: 0.953
+Epoch id: 13, Training steps: 1300, Avg loss: 0.990
+Epoch id: 13, Training steps: 1400, Avg loss: 1.025
+Epoch id: 13, Training steps: 1500, Avg loss: 1.012
+Epoch id: 13, Training steps: 1600, Avg loss: 0.955
+Epoch id: 13, Training steps: 1700, Avg loss: 0.887
+              precision    recall  f1-score   support
+
+           0      0.296     0.382     0.333       212
+           1      0.657     0.551     0.599       490
+           2      0.237     0.260     0.248       123
+           3      0.481     0.580     0.526       245
+           4      0.339     0.309     0.323       194
+           5      0.258     0.262     0.260        65
+           6      0.319     0.224     0.263        98
+
+    accuracy                          0.437      1427
+   macro avg      0.369     0.367     0.365      1427
+weighted avg      0.452     0.437     0.441      1427
+
+Epoch id: 14, Training steps: 100, Avg loss: 1.457
+Epoch id: 14, Training steps: 200, Avg loss: 0.911
+Epoch id: 14, Training steps: 300, Avg loss: 1.013
+Epoch id: 14, Training steps: 400, Avg loss: 0.932
+Epoch id: 14, Training steps: 500, Avg loss: 0.925
+Epoch id: 14, Training steps: 600, Avg loss: 0.885
+Epoch id: 14, Training steps: 700, Avg loss: 0.898
+Epoch id: 14, Training steps: 800, Avg loss: 0.983
+Epoch id: 14, Training steps: 900, Avg loss: 0.977
+Epoch id: 14, Training steps: 1000, Avg loss: 0.931
+Epoch id: 14, Training steps: 1100, Avg loss: 0.912
+Epoch id: 14, Training steps: 1200, Avg loss: 0.936
+Epoch id: 14, Training steps: 1300, Avg loss: 0.987
+Epoch id: 14, Training steps: 1400, Avg loss: 1.010
+Epoch id: 14, Training steps: 1500, Avg loss: 0.989
+Epoch id: 14, Training steps: 1600, Avg loss: 0.926
+Epoch id: 14, Training steps: 1700, Avg loss: 0.845
+              precision    recall  f1-score   support
+
+           0      0.303     0.373     0.334       212
+           1      0.658     0.549     0.598       490
+           2      0.235     0.252     0.243       123
+           3      0.498     0.567     0.531       245
+           4      0.335     0.345     0.340       194
+           5      0.250     0.262     0.256        65
+           6      0.295     0.235     0.261        98
+
+    accuracy                          0.438      1427
+   macro avg      0.368     0.369     0.366      1427
+weighted avg      0.454     0.438     0.443      1427
+
+Epoch id: 15, Training steps: 100, Avg loss: 1.425
+Epoch id: 15, Training steps: 200, Avg loss: 0.903
+Epoch id: 15, Training steps: 300, Avg loss: 1.007
+Epoch id: 15, Training steps: 400, Avg loss: 0.927
+Epoch id: 15, Training steps: 500, Avg loss: 0.911
+Epoch id: 15, Training steps: 600, Avg loss: 0.869
+Epoch id: 15, Training steps: 700, Avg loss: 0.889
+Epoch id: 15, Training steps: 800, Avg loss: 0.954
+Epoch id: 15, Training steps: 900, Avg loss: 0.978
+Epoch id: 15, Training steps: 1000, Avg loss: 0.923
+Epoch id: 15, Training steps: 1100, Avg loss: 0.908
+Epoch id: 15, Training steps: 1200, Avg loss: 0.926
+Epoch id: 15, Training steps: 1300, Avg loss: 0.966
+Epoch id: 15, Training steps: 1400, Avg loss: 0.995
+Epoch id: 15, Training steps: 1500, Avg loss: 0.977
+Epoch id: 15, Training steps: 1600, Avg loss: 0.923
+Epoch id: 15, Training steps: 1700, Avg loss: 0.828
+              precision    recall  f1-score   support
+
+           0      0.301     0.354     0.325       212
+           1      0.654     0.537     0.590       490
+           2      0.233     0.220     0.226       123
+           3      0.490     0.580     0.531       245
+           4      0.324     0.371     0.346       194
+           5      0.260     0.200     0.226        65
+           6      0.265     0.265     0.265        98
+
+    accuracy                          0.433      1427
+   macro avg      0.361     0.361     0.358      1427
+weighted avg      0.448     0.433     0.437      1427
+
+Test set evaluation.
+The number of evaluation instances:  1428
+              precision    recall  f1-score   support
+
+           0      0.280     0.307     0.293       212
+           1      0.652     0.587     0.618       489
+           2      0.239     0.260     0.249       123
+           3      0.500     0.535     0.517       245
+           4      0.341     0.392     0.365       194
+           5      0.396     0.288     0.333        66
+           6      0.364     0.327     0.344        98
+
+    accuracy                          0.450      1427
+   macro avg      0.396     0.385     0.388      1427
+weighted avg      0.461     0.450     0.454      1427
+lr4e-6
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=2e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=42)
+Start training.
+Batch size:  8
+The number of training instances: 14000
+Epoch id: 1, Training steps: 100, Avg loss: 1.948
+Epoch id: 1, Training steps: 200, Avg loss: 1.950
+Epoch id: 1, Training steps: 300, Avg loss: 1.944
+Epoch id: 1, Training steps: 400, Avg loss: 1.949
+Epoch id: 1, Training steps: 500, Avg loss: 1.946
+Epoch id: 1, Training steps: 600, Avg loss: 1.940
+Epoch id: 1, Training steps: 700, Avg loss: 1.935
+Epoch id: 1, Training steps: 800, Avg loss: 1.940
+Epoch id: 1, Training steps: 900, Avg loss: 1.935
+Epoch id: 1, Training steps: 1000, Avg loss: 1.928
+Epoch id: 1, Training steps: 1100, Avg loss: 1.933
+Epoch id: 1, Training steps: 1200, Avg loss: 1.927
+Epoch id: 1, Training steps: 1300, Avg loss: 1.924
+Epoch id: 1, Training steps: 1400, Avg loss: 1.913
+Epoch id: 1, Training steps: 1500, Avg loss: 1.912
+Epoch id: 1, Training steps: 1600, Avg loss: 1.903
+Epoch id: 1, Training steps: 1700, Avg loss: 1.908
+              precision    recall  f1-score   support
+
+           0      0.201     0.533     0.292       212
+           1      0.416     0.500     0.454       490
+           2      0.154     0.211     0.178       123
+           3      0.394     0.053     0.094       245
+           4      0.250     0.005     0.010       194
+           5      0.114     0.123     0.119        65
+           6      0.000     0.000     0.000        98
+
+    accuracy                          0.285      1427
+   macro avg      0.218     0.204     0.164      1427
+weighted avg      0.293     0.285     0.237      1427
+
+Epoch id: 2, Training steps: 100, Avg loss: 2.839
+Epoch id: 2, Training steps: 200, Avg loss: 1.879
+Epoch id: 2, Training steps: 300, Avg loss: 1.870
+Epoch id: 2, Training steps: 400, Avg loss: 1.867
+Epoch id: 2, Training steps: 500, Avg loss: 1.850
+Epoch id: 2, Training steps: 600, Avg loss: 1.825
+Epoch id: 2, Training steps: 700, Avg loss: 1.807
+Epoch id: 2, Training steps: 800, Avg loss: 1.812
+Epoch id: 2, Training steps: 900, Avg loss: 1.794
+Epoch id: 2, Training steps: 1000, Avg loss: 1.772
+Epoch id: 2, Training steps: 1100, Avg loss: 1.766
+Epoch id: 2, Training steps: 1200, Avg loss: 1.739
+Epoch id: 2, Training steps: 1300, Avg loss: 1.761
+Epoch id: 2, Training steps: 1400, Avg loss: 1.729
+Epoch id: 2, Training steps: 1500, Avg loss: 1.724
+Epoch id: 2, Training steps: 1600, Avg loss: 1.672
+Epoch id: 2, Training steps: 1700, Avg loss: 1.713
+              precision    recall  f1-score   support
+
+           0      0.235     0.453     0.310       212
+           1      0.549     0.539     0.544       490
+           2      0.196     0.220     0.207       123
+           3      0.367     0.343     0.354       245
+           4      0.270     0.155     0.197       194
+           5      0.200     0.154     0.174        65
+           6      0.300     0.031     0.056        98
+
+    accuracy                          0.360      1427
+   macro avg      0.302     0.270     0.263      1427
+weighted avg      0.370     0.360     0.350      1427
+
+Epoch id: 3, Training steps: 100, Avg loss: 2.539
+Epoch id: 3, Training steps: 200, Avg loss: 1.665
+Epoch id: 3, Training steps: 300, Avg loss: 1.684
+Epoch id: 3, Training steps: 400, Avg loss: 1.666
+Epoch id: 3, Training steps: 500, Avg loss: 1.651
+Epoch id: 3, Training steps: 600, Avg loss: 1.610
+Epoch id: 3, Training steps: 700, Avg loss: 1.605
+Epoch id: 3, Training steps: 800, Avg loss: 1.638
+Epoch id: 3, Training steps: 900, Avg loss: 1.623
+Epoch id: 3, Training steps: 1000, Avg loss: 1.599
+Epoch id: 3, Training steps: 1100, Avg loss: 1.595
+Epoch id: 3, Training steps: 1200, Avg loss: 1.583
+Epoch id: 3, Training steps: 1300, Avg loss: 1.631
+Epoch id: 3, Training steps: 1400, Avg loss: 1.605
+Epoch id: 3, Training steps: 1500, Avg loss: 1.588
+Epoch id: 3, Training steps: 1600, Avg loss: 1.543
+Epoch id: 3, Training steps: 1700, Avg loss: 1.576
+              precision    recall  f1-score   support
+
+           0      0.251     0.410     0.312       212
+           1      0.590     0.608     0.599       490
+           2      0.203     0.203     0.203       123
+           3      0.412     0.429     0.420       245
+           4      0.293     0.222     0.252       194
+           5      0.267     0.123     0.168        65
+           6      0.476     0.102     0.168        98
+
+    accuracy                          0.404      1427
+   macro avg      0.356     0.300     0.303      1427
+weighted avg      0.413     0.404     0.395      1427
+
+Epoch id: 4, Training steps: 100, Avg loss: 2.364
+Epoch id: 4, Training steps: 200, Avg loss: 1.530
+Epoch id: 4, Training steps: 300, Avg loss: 1.577
+Epoch id: 4, Training steps: 400, Avg loss: 1.556
+Epoch id: 4, Training steps: 500, Avg loss: 1.519
+Epoch id: 4, Training steps: 600, Avg loss: 1.490
+Epoch id: 4, Training steps: 700, Avg loss: 1.493
+Epoch id: 4, Training steps: 800, Avg loss: 1.542
+Epoch id: 4, Training steps: 900, Avg loss: 1.528
+Epoch id: 4, Training steps: 1000, Avg loss: 1.491
+Epoch id: 4, Training steps: 1100, Avg loss: 1.481
+Epoch id: 4, Training steps: 1200, Avg loss: 1.482
+Epoch id: 4, Training steps: 1300, Avg loss: 1.542
+Epoch id: 4, Training steps: 1400, Avg loss: 1.513
+Epoch id: 4, Training steps: 1500, Avg loss: 1.506
+Epoch id: 4, Training steps: 1600, Avg loss: 1.475
+Epoch id: 4, Training steps: 1700, Avg loss: 1.489
+              precision    recall  f1-score   support
+
+           0      0.284     0.382     0.326       212
+           1      0.626     0.598     0.612       490
+           2      0.242     0.179     0.206       123
+           3      0.424     0.510     0.463       245
+           4      0.283     0.320     0.300       194
+           5      0.281     0.138     0.186        65
+           6      0.459     0.173     0.252        98
+
+    accuracy                          0.427      1427
+   macro avg      0.371     0.329     0.335      1427
+weighted avg      0.434     0.427     0.422      1427
+
+Epoch id: 5, Training steps: 100, Avg loss: 2.248
+Epoch id: 5, Training steps: 200, Avg loss: 1.447
+Epoch id: 5, Training steps: 300, Avg loss: 1.501
+Epoch id: 5, Training steps: 400, Avg loss: 1.490
+Epoch id: 5, Training steps: 500, Avg loss: 1.422
+Epoch id: 5, Training steps: 600, Avg loss: 1.419
+Epoch id: 5, Training steps: 700, Avg loss: 1.420
+Epoch id: 5, Training steps: 800, Avg loss: 1.468
+Epoch id: 5, Training steps: 900, Avg loss: 1.464
+Epoch id: 5, Training steps: 1000, Avg loss: 1.435
+Epoch id: 5, Training steps: 1100, Avg loss: 1.410
+Epoch id: 5, Training steps: 1200, Avg loss: 1.404
+Epoch id: 5, Training steps: 1300, Avg loss: 1.490
+Epoch id: 5, Training steps: 1400, Avg loss: 1.457
+Epoch id: 5, Training steps: 1500, Avg loss: 1.448
+Epoch id: 5, Training steps: 1600, Avg loss: 1.407
+Epoch id: 5, Training steps: 1700, Avg loss: 1.406
+              precision    recall  f1-score   support
+
+           0      0.299     0.377     0.333       212
+           1      0.626     0.608     0.617       490
+           2      0.259     0.179     0.212       123
+           3      0.473     0.539     0.504       245
+           4      0.296     0.381     0.333       194
+           5      0.370     0.154     0.217        65
+           6      0.452     0.194     0.271        98
+
+    accuracy                          0.445      1427
+   macro avg      0.396     0.347     0.355      1427
+weighted avg      0.451     0.445     0.440      1427
+
+Epoch id: 6, Training steps: 100, Avg loss: 2.147
+Epoch id: 6, Training steps: 200, Avg loss: 1.396
+Epoch id: 6, Training steps: 300, Avg loss: 1.457
+Epoch id: 6, Training steps: 400, Avg loss: 1.428
+Epoch id: 6, Training steps: 500, Avg loss: 1.362
+Epoch id: 6, Training steps: 600, Avg loss: 1.347
+Epoch id: 6, Training steps: 700, Avg loss: 1.353
+Epoch id: 6, Training steps: 800, Avg loss: 1.412
+Epoch id: 6, Training steps: 900, Avg loss: 1.407
+Epoch id: 6, Training steps: 1000, Avg loss: 1.383
+Epoch id: 6, Training steps: 1100, Avg loss: 1.344
+Epoch id: 6, Training steps: 1200, Avg loss: 1.349
+Epoch id: 6, Training steps: 1300, Avg loss: 1.437
+Epoch id: 6, Training steps: 1400, Avg loss: 1.411
+Epoch id: 6, Training steps: 1500, Avg loss: 1.403
+Epoch id: 6, Training steps: 1600, Avg loss: 1.368
+Epoch id: 6, Training steps: 1700, Avg loss: 1.356
+              precision    recall  f1-score   support
+
+           0      0.307     0.368     0.335       212
+           1      0.624     0.584     0.603       490
+           2      0.240     0.195     0.215       123
+           3      0.466     0.584     0.518       245
+           4      0.299     0.345     0.321       194
+           5      0.325     0.200     0.248        65
+           6      0.409     0.184     0.254        98
+
+    accuracy                          0.441      1427
+   macro avg      0.382     0.351     0.356      1427
+weighted avg      0.444     0.441     0.437      1427
+
+Epoch id: 7, Training steps: 100, Avg loss: 2.080
+Epoch id: 7, Training steps: 200, Avg loss: 1.349
+Epoch id: 7, Training steps: 300, Avg loss: 1.402
+Epoch id: 7, Training steps: 400, Avg loss: 1.375
+Epoch id: 7, Training steps: 500, Avg loss: 1.322
+Epoch id: 7, Training steps: 600, Avg loss: 1.286
+Epoch id: 7, Training steps: 700, Avg loss: 1.310
+Epoch id: 7, Training steps: 800, Avg loss: 1.370
+Epoch id: 7, Training steps: 900, Avg loss: 1.365
+Epoch id: 7, Training steps: 1000, Avg loss: 1.335
+Epoch id: 7, Training steps: 1100, Avg loss: 1.305
+Epoch id: 7, Training steps: 1200, Avg loss: 1.300
+Epoch id: 7, Training steps: 1300, Avg loss: 1.395
+Epoch id: 7, Training steps: 1400, Avg loss: 1.373
+Epoch id: 7, Training steps: 1500, Avg loss: 1.364
+Epoch id: 7, Training steps: 1600, Avg loss: 1.333
+Epoch id: 7, Training steps: 1700, Avg loss: 1.307
+              precision    recall  f1-score   support
+
+           0      0.316     0.382     0.346       212
+           1      0.653     0.567     0.607       490
+           2      0.209     0.187     0.197       123
+           3      0.461     0.584     0.515       245
+           4      0.285     0.345     0.312       194
+           5      0.318     0.215     0.257        65
+           6      0.435     0.204     0.278        98
+
+    accuracy                          0.439      1427
+   macro avg      0.382     0.355     0.359      1427
+weighted avg      0.451     0.439     0.439      1427
+
+Epoch id: 8, Training steps: 100, Avg loss: 2.013
+Epoch id: 8, Training steps: 200, Avg loss: 1.312
+Epoch id: 8, Training steps: 300, Avg loss: 1.367
+Epoch id: 8, Training steps: 400, Avg loss: 1.331
+Epoch id: 8, Training steps: 500, Avg loss: 1.271
+Epoch id: 8, Training steps: 600, Avg loss: 1.251
+Epoch id: 8, Training steps: 700, Avg loss: 1.281
+Epoch id: 8, Training steps: 800, Avg loss: 1.333
+Epoch id: 8, Training steps: 900, Avg loss: 1.340
+Epoch id: 8, Training steps: 1000, Avg loss: 1.306
+Epoch id: 8, Training steps: 1100, Avg loss: 1.268
+Epoch id: 8, Training steps: 1200, Avg loss: 1.268
+Epoch id: 8, Training steps: 1300, Avg loss: 1.369
+Epoch id: 8, Training steps: 1400, Avg loss: 1.346
+Epoch id: 8, Training steps: 1500, Avg loss: 1.338
+Epoch id: 8, Training steps: 1600, Avg loss: 1.313
+Epoch id: 8, Training steps: 1700, Avg loss: 1.262
+              precision    recall  f1-score   support
+
+           0      0.314     0.382     0.345       212
+           1      0.646     0.561     0.600       490
+           2      0.195     0.179     0.186       123
+           3      0.467     0.608     0.528       245
+           4      0.292     0.330     0.310       194
+           5      0.341     0.231     0.275        65
+           6      0.375     0.184     0.247        98
+
+    accuracy                          0.437      1427
+   macro avg      0.376     0.354     0.356      1427
+weighted avg      0.446     0.437     0.436      1427
+
+Epoch id: 9, Training steps: 100, Avg loss: 1.953
+Epoch id: 9, Training steps: 200, Avg loss: 1.290
+Epoch id: 9, Training steps: 300, Avg loss: 1.355
+Epoch id: 9, Training steps: 400, Avg loss: 1.322
+Epoch id: 9, Training steps: 500, Avg loss: 1.262
+Epoch id: 9, Training steps: 600, Avg loss: 1.213
+Epoch id: 9, Training steps: 700, Avg loss: 1.237
+Epoch id: 9, Training steps: 800, Avg loss: 1.309
+Epoch id: 9, Training steps: 900, Avg loss: 1.312
+Epoch id: 9, Training steps: 1000, Avg loss: 1.269
+Epoch id: 9, Training steps: 1100, Avg loss: 1.243
+Epoch id: 9, Training steps: 1200, Avg loss: 1.247
+Epoch id: 9, Training steps: 1300, Avg loss: 1.334
+Epoch id: 9, Training steps: 1400, Avg loss: 1.321
+Epoch id: 9, Training steps: 1500, Avg loss: 1.305
+Epoch id: 9, Training steps: 1600, Avg loss: 1.283
+Epoch id: 9, Training steps: 1700, Avg loss: 1.231
+              precision    recall  f1-score   support
+
+           0      0.316     0.401     0.353       212
+           1      0.653     0.535     0.588       490
+           2      0.198     0.203     0.201       123
+           3      0.459     0.596     0.519       245
+           4      0.285     0.294     0.289       194
+           5      0.274     0.262     0.268        65
+           6      0.392     0.204     0.268        98
+
+    accuracy                          0.429      1427
+   macro avg      0.368     0.356     0.355      1427
+weighted avg      0.445     0.429     0.431      1427
+
+Epoch id: 10, Training steps: 100, Avg loss: 1.931
+Epoch id: 10, Training steps: 200, Avg loss: 1.251
+Epoch id: 10, Training steps: 300, Avg loss: 1.330
+Epoch id: 10, Training steps: 400, Avg loss: 1.284
+Epoch id: 10, Training steps: 500, Avg loss: 1.220
+Epoch id: 10, Training steps: 600, Avg loss: 1.203
+Epoch id: 10, Training steps: 700, Avg loss: 1.227
+Epoch id: 10, Training steps: 800, Avg loss: 1.275
+Epoch id: 10, Training steps: 900, Avg loss: 1.285
+Epoch id: 10, Training steps: 1000, Avg loss: 1.241
+Epoch id: 10, Training steps: 1100, Avg loss: 1.227
+Epoch id: 10, Training steps: 1200, Avg loss: 1.228
+Epoch id: 10, Training steps: 1300, Avg loss: 1.319
+Epoch id: 10, Training steps: 1400, Avg loss: 1.300
+Epoch id: 10, Training steps: 1500, Avg loss: 1.289
+Epoch id: 10, Training steps: 1600, Avg loss: 1.265
+Epoch id: 10, Training steps: 1700, Avg loss: 1.209
+              precision    recall  f1-score   support
+
+           0      0.317     0.401     0.354       212
+           1      0.668     0.518     0.584       490
+           2      0.192     0.187     0.189       123
+           3      0.447     0.616     0.518       245
+           4      0.285     0.304     0.294       194
+           5      0.306     0.292     0.299        65
+           6      0.385     0.204     0.267        98
+
+    accuracy                          0.428      1427
+   macro avg      0.371     0.360     0.358      1427
+weighted avg      0.449     0.428     0.430      1427
+
+Epoch id: 11, Training steps: 100, Avg loss: 1.898
+Epoch id: 11, Training steps: 200, Avg loss: 1.239
+Epoch id: 11, Training steps: 300, Avg loss: 1.297
+Epoch id: 11, Training steps: 400, Avg loss: 1.263
+Epoch id: 11, Training steps: 500, Avg loss: 1.196
+Epoch id: 11, Training steps: 600, Avg loss: 1.177
+Epoch id: 11, Training steps: 700, Avg loss: 1.204
+Epoch id: 11, Training steps: 800, Avg loss: 1.253
+Epoch id: 11, Training steps: 900, Avg loss: 1.269
+Epoch id: 11, Training steps: 1000, Avg loss: 1.237
+Epoch id: 11, Training steps: 1100, Avg loss: 1.204
+Epoch id: 11, Training steps: 1200, Avg loss: 1.205
+Epoch id: 11, Training steps: 1300, Avg loss: 1.292
+Epoch id: 11, Training steps: 1400, Avg loss: 1.282
+Epoch id: 11, Training steps: 1500, Avg loss: 1.273
+Epoch id: 11, Training steps: 1600, Avg loss: 1.251
+Epoch id: 11, Training steps: 1700, Avg loss: 1.200
+              precision    recall  f1-score   support
+
+           0      0.322     0.401     0.357       212
+           1      0.669     0.520     0.586       490
+           2      0.195     0.195     0.195       123
+           3      0.443     0.620     0.517       245
+           4      0.294     0.299     0.297       194
+           5      0.306     0.292     0.299        65
+           6      0.368     0.214     0.271        98
+
+    accuracy                          0.430      1427
+   macro avg      0.371     0.363     0.360      1427
+weighted avg      0.450     0.430     0.432      1427
+
+Epoch id: 12, Training steps: 100, Avg loss: 1.861
+Epoch id: 12, Training steps: 200, Avg loss: 1.218
+Epoch id: 12, Training steps: 300, Avg loss: 1.289
+Epoch id: 12, Training steps: 400, Avg loss: 1.244
+Epoch id: 12, Training steps: 500, Avg loss: 1.177
+Epoch id: 12, Training steps: 600, Avg loss: 1.169
+Epoch id: 12, Training steps: 700, Avg loss: 1.188
+Epoch id: 12, Training steps: 800, Avg loss: 1.226
+Epoch id: 12, Training steps: 900, Avg loss: 1.250
+Epoch id: 12, Training steps: 1000, Avg loss: 1.199
+Epoch id: 12, Training steps: 1100, Avg loss: 1.193
+Epoch id: 12, Training steps: 1200, Avg loss: 1.194
+Epoch id: 12, Training steps: 1300, Avg loss: 1.279
+Epoch id: 12, Training steps: 1400, Avg loss: 1.274
+Epoch id: 12, Training steps: 1500, Avg loss: 1.254
+Epoch id: 12, Training steps: 1600, Avg loss: 1.224
+Epoch id: 12, Training steps: 1700, Avg loss: 1.180
+              precision    recall  f1-score   support
+
+           0      0.312     0.401     0.351       212
+           1      0.668     0.533     0.593       490
+           2      0.200     0.195     0.198       123
+           3      0.452     0.620     0.523       245
+           4      0.299     0.284     0.291       194
+           5      0.303     0.308     0.305        65
+           6      0.362     0.214     0.269        98
+
+    accuracy                          0.433      1427
+   macro avg      0.371     0.365     0.361      1427
+weighted avg      0.450     0.433     0.434      1427
+
+Epoch id: 13, Training steps: 100, Avg loss: 1.843
+Epoch id: 13, Training steps: 200, Avg loss: 1.204
+Epoch id: 13, Training steps: 300, Avg loss: 1.287
+Epoch id: 13, Training steps: 400, Avg loss: 1.238
+Epoch id: 13, Training steps: 500, Avg loss: 1.188
+Epoch id: 13, Training steps: 600, Avg loss: 1.135
+Epoch id: 13, Training steps: 700, Avg loss: 1.174
+Epoch id: 13, Training steps: 800, Avg loss: 1.225
+Epoch id: 13, Training steps: 900, Avg loss: 1.229
+Epoch id: 13, Training steps: 1000, Avg loss: 1.202
+Epoch id: 13, Training steps: 1100, Avg loss: 1.168
+Epoch id: 13, Training steps: 1200, Avg loss: 1.175
+Epoch id: 13, Training steps: 1300, Avg loss: 1.268
+Epoch id: 13, Training steps: 1400, Avg loss: 1.261
+Epoch id: 13, Training steps: 1500, Avg loss: 1.245
+Epoch id: 13, Training steps: 1600, Avg loss: 1.217
+Epoch id: 13, Training steps: 1700, Avg loss: 1.165
+              precision    recall  f1-score   support
+
+           0      0.319     0.396     0.354       212
+           1      0.668     0.537     0.595       490
+           2      0.200     0.179     0.189       123
+           3      0.448     0.633     0.525       245
+           4      0.308     0.294     0.301       194
+           5      0.299     0.308     0.303        65
+           6      0.339     0.214     0.263        98
+
+    accuracy                          0.436      1427
+   macro avg      0.369     0.366     0.361      1427
+weighted avg      0.450     0.436     0.436      1427
+
+Epoch id: 14, Training steps: 100, Avg loss: 1.834
+Epoch id: 14, Training steps: 200, Avg loss: 1.192
+Epoch id: 14, Training steps: 300, Avg loss: 1.267
+Epoch id: 14, Training steps: 400, Avg loss: 1.223
+Epoch id: 14, Training steps: 500, Avg loss: 1.173
+Epoch id: 14, Training steps: 600, Avg loss: 1.132
+Epoch id: 14, Training steps: 700, Avg loss: 1.162
+Epoch id: 14, Training steps: 800, Avg loss: 1.207
+Epoch id: 14, Training steps: 900, Avg loss: 1.230
+Epoch id: 14, Training steps: 1000, Avg loss: 1.190
+Epoch id: 14, Training steps: 1100, Avg loss: 1.167
+Epoch id: 14, Training steps: 1200, Avg loss: 1.160
+Epoch id: 14, Training steps: 1300, Avg loss: 1.261
+Epoch id: 14, Training steps: 1400, Avg loss: 1.252
+Epoch id: 14, Training steps: 1500, Avg loss: 1.232
+Epoch id: 14, Training steps: 1600, Avg loss: 1.220
+Epoch id: 14, Training steps: 1700, Avg loss: 1.154
+              precision    recall  f1-score   support
+
+           0      0.316     0.373     0.342       212
+           1      0.666     0.557     0.607       490
+           2      0.206     0.179     0.191       123
+           3      0.475     0.612     0.535       245
+           4      0.294     0.325     0.309       194
+           5      0.316     0.277     0.295        65
+           6      0.329     0.245     0.281        98
+
+    accuracy                          0.441      1427
+   macro avg      0.372     0.367     0.366      1427
+weighted avg      0.452     0.441     0.442      1427
+
+Epoch id: 15, Training steps: 100, Avg loss: 1.811
+Epoch id: 15, Training steps: 200, Avg loss: 1.188
+Epoch id: 15, Training steps: 300, Avg loss: 1.257
+Epoch id: 15, Training steps: 400, Avg loss: 1.220
+Epoch id: 15, Training steps: 500, Avg loss: 1.158
+Epoch id: 15, Training steps: 600, Avg loss: 1.117
+Epoch id: 15, Training steps: 700, Avg loss: 1.149
+Epoch id: 15, Training steps: 800, Avg loss: 1.199
+Epoch id: 15, Training steps: 900, Avg loss: 1.216
+Epoch id: 15, Training steps: 1000, Avg loss: 1.182
+Epoch id: 15, Training steps: 1100, Avg loss: 1.159
+Epoch id: 15, Training steps: 1200, Avg loss: 1.149
+Epoch id: 15, Training steps: 1300, Avg loss: 1.249
+Epoch id: 15, Training steps: 1400, Avg loss: 1.234
+Epoch id: 15, Training steps: 1500, Avg loss: 1.225
+Epoch id: 15, Training steps: 1600, Avg loss: 1.204
+Epoch id: 15, Training steps: 1700, Avg loss: 1.149
+              precision    recall  f1-score   support
+
+           0      0.318     0.368     0.341       212
+           1      0.666     0.545     0.599       490
+           2      0.208     0.179     0.192       123
+           3      0.473     0.604     0.530       245
+           4      0.308     0.356     0.330       194
+           5      0.370     0.262     0.306        65
+           6      0.304     0.286     0.295        98
+
+    accuracy                          0.441      1427
+   macro avg      0.378     0.371     0.371      1427
+weighted avg      0.455     0.441     0.443      1427
+
+Test set evaluation.
+The number of evaluation instances:  1428
+              precision    recall  f1-score   support
+
+           0      0.269     0.283     0.276       212
+           1      0.667     0.597     0.630       489
+           2      0.254     0.252     0.253       123
+           3      0.472     0.551     0.508       245
+           4      0.336     0.366     0.351       194
+           5      0.300     0.273     0.286        66
+           6      0.310     0.276     0.292        98
+
+    accuracy                          0.444      1427
+   macro avg      0.373     0.371     0.371      1427
+weighted avg      0.452     0.444     0.447      1427
+
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=2e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=42)
+Start training.
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=2e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=42)
+Start training.
+Batch size:  8
+The number of training instances: 20820
+Epoch id: 1, Training steps: 100, Avg loss: 1.834
+Epoch id: 1, Training steps: 200, Avg loss: 1.299
+Epoch id: 1, Training steps: 300, Avg loss: 0.822
+Epoch id: 1, Training steps: 400, Avg loss: 0.654
+Epoch id: 1, Training steps: 500, Avg loss: 0.660
+Epoch id: 1, Training steps: 600, Avg loss: 0.639
+Epoch id: 1, Training steps: 700, Avg loss: 0.604
+Epoch id: 1, Training steps: 800, Avg loss: 0.613
+Epoch id: 1, Training steps: 900, Avg loss: 0.565
+Epoch id: 1, Training steps: 1000, Avg loss: 0.583
+Epoch id: 1, Training steps: 1100, Avg loss: 0.567
+Epoch id: 1, Training steps: 1200, Avg loss: 0.544
+Epoch id: 1, Training steps: 1300, Avg loss: 0.492
+Epoch id: 1, Training steps: 1400, Avg loss: 0.424
+Epoch id: 1, Training steps: 1500, Avg loss: 0.394
+Epoch id: 1, Training steps: 1600, Avg loss: 0.373
+Epoch id: 1, Training steps: 1700, Avg loss: 0.286
+Epoch id: 1, Training steps: 1800, Avg loss: 0.217
+Epoch id: 1, Training steps: 1900, Avg loss: 0.255
+Epoch id: 1, Training steps: 2000, Avg loss: 0.176
+Epoch id: 1, Training steps: 2100, Avg loss: 0.213
+Epoch id: 1, Training steps: 2200, Avg loss: 0.200
+Epoch id: 1, Training steps: 2300, Avg loss: 0.227
+Epoch id: 1, Training steps: 2400, Avg loss: 0.237
+Epoch id: 1, Training steps: 2500, Avg loss: 0.228
+Epoch id: 1, Training steps: 2600, Avg loss: 0.194
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=2e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=42)
+Start training.
+Batch size:  8
+The number of training instances: 20820
+Epoch id: 1, Training steps: 100, Avg loss: 1.834
+Epoch id: 1, Training steps: 200, Avg loss: 1.299
+Epoch id: 1, Training steps: 300, Avg loss: 0.822
+Epoch id: 1, Training steps: 400, Avg loss: 0.654
+Epoch id: 1, Training steps: 500, Avg loss: 0.660
+Epoch id: 1, Training steps: 600, Avg loss: 0.639
+Epoch id: 1, Training steps: 700, Avg loss: 0.604
+Epoch id: 1, Training steps: 800, Avg loss: 0.613
+Epoch id: 1, Training steps: 900, Avg loss: 0.565
+Epoch id: 1, Training steps: 1000, Avg loss: 0.583
+Epoch id: 1, Training steps: 1100, Avg loss: 0.567
+Epoch id: 1, Training steps: 1200, Avg loss: 0.544
+Epoch id: 1, Training steps: 1300, Avg loss: 0.492
+Epoch id: 1, Training steps: 1400, Avg loss: 0.424
+Epoch id: 1, Training steps: 1500, Avg loss: 0.394
+Epoch id: 1, Training steps: 1600, Avg loss: 0.373
+Epoch id: 1, Training steps: 1700, Avg loss: 0.286
+Epoch id: 1, Training steps: 1800, Avg loss: 0.217
+Epoch id: 1, Training steps: 1900, Avg loss: 0.255
+Epoch id: 1, Training steps: 2000, Avg loss: 0.176
+Epoch id: 1, Training steps: 2100, Avg loss: 0.213
+Epoch id: 1, Training steps: 2200, Avg loss: 0.200
+Epoch id: 1, Training steps: 2300, Avg loss: 0.227
+Epoch id: 1, Training steps: 2400, Avg loss: 0.237
+Epoch id: 1, Training steps: 2500, Avg loss: 0.228
+Epoch id: 1, Training steps: 2600, Avg loss: 0.194
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=2e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=42)
+Start training.
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=2e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=42)
+Start training.
+Batch size:  8
+The number of training instances: 20820
+Epoch id: 1, Training steps: 100, Avg loss: 1.834
+Epoch id: 1, Training steps: 200, Avg loss: 1.299
+Epoch id: 1, Training steps: 300, Avg loss: 0.822
+Epoch id: 1, Training steps: 400, Avg loss: 0.654
+Epoch id: 1, Training steps: 500, Avg loss: 0.660
+Epoch id: 1, Training steps: 600, Avg loss: 0.639
+Epoch id: 1, Training steps: 700, Avg loss: 0.604
+Epoch id: 1, Training steps: 800, Avg loss: 0.613
+Epoch id: 1, Training steps: 900, Avg loss: 0.565
+Epoch id: 1, Training steps: 1000, Avg loss: 0.583
+Epoch id: 1, Training steps: 1100, Avg loss: 0.567
+Epoch id: 1, Training steps: 1200, Avg loss: 0.544
+Epoch id: 1, Training steps: 1300, Avg loss: 0.492
+Epoch id: 1, Training steps: 1400, Avg loss: 0.424
+Epoch id: 1, Training steps: 1500, Avg loss: 0.394
+Epoch id: 1, Training steps: 1600, Avg loss: 0.373
+Epoch id: 1, Training steps: 1700, Avg loss: 0.286
+Epoch id: 1, Training steps: 1800, Avg loss: 0.217
+Epoch id: 1, Training steps: 1900, Avg loss: 0.255
+Epoch id: 1, Training steps: 2000, Avg loss: 0.176
+Epoch id: 1, Training steps: 2100, Avg loss: 0.213
+Epoch id: 1, Training steps: 2200, Avg loss: 0.200
+Epoch id: 1, Training steps: 2300, Avg loss: 0.227
+Epoch id: 1, Training steps: 2400, Avg loss: 0.237
+Epoch id: 1, Training steps: 2500, Avg loss: 0.228
+Epoch id: 1, Training steps: 2600, Avg loss: 0.194
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=2e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=42)
+Start training.
+Batch size:  8
+The number of training instances: 20820
+Epoch id: 1, Training steps: 100, Avg loss: 1.834
+Epoch id: 1, Training steps: 200, Avg loss: 1.299
+Epoch id: 1, Training steps: 300, Avg loss: 0.822
+Epoch id: 1, Training steps: 400, Avg loss: 0.654
+Epoch id: 1, Training steps: 500, Avg loss: 0.660
+Epoch id: 1, Training steps: 600, Avg loss: 0.639
+Epoch id: 1, Training steps: 700, Avg loss: 0.604
+Epoch id: 1, Training steps: 800, Avg loss: 0.613
+Epoch id: 1, Training steps: 900, Avg loss: 0.565
+Epoch id: 1, Training steps: 1000, Avg loss: 0.583
+Epoch id: 1, Training steps: 1100, Avg loss: 0.567
+Epoch id: 1, Training steps: 1200, Avg loss: 0.544
+Epoch id: 1, Training steps: 1300, Avg loss: 0.492
+Epoch id: 1, Training steps: 1400, Avg loss: 0.424
+Epoch id: 1, Training steps: 1500, Avg loss: 0.394
+Epoch id: 1, Training steps: 1600, Avg loss: 0.373
+Epoch id: 1, Training steps: 1700, Avg loss: 0.286
+Epoch id: 1, Training steps: 1800, Avg loss: 0.217
+Epoch id: 1, Training steps: 1900, Avg loss: 0.255
+Epoch id: 1, Training steps: 2000, Avg loss: 0.176
+Epoch id: 1, Training steps: 2100, Avg loss: 0.213
+Epoch id: 1, Training steps: 2200, Avg loss: 0.200
+Epoch id: 1, Training steps: 2300, Avg loss: 0.227
+Epoch id: 1, Training steps: 2400, Avg loss: 0.237
+Epoch id: 1, Training steps: 2500, Avg loss: 0.228
+Epoch id: 1, Training steps: 2600, Avg loss: 0.194
+              precision    recall  f1-score   support
+
+           0      0.870     0.838     0.854       519
+           1      0.000     0.000     0.000        27
+           2      0.941     0.969     0.954      1535
+
+    accuracy                          0.924      2081
+   macro avg      0.604     0.602     0.603      2081
+weighted avg      0.911     0.924     0.917      2081
+
+Epoch id: 2, Training steps: 100, Avg loss: 0.191
+Epoch id: 2, Training steps: 200, Avg loss: 0.205
+Epoch id: 2, Training steps: 300, Avg loss: 0.216
+Epoch id: 2, Training steps: 400, Avg loss: 0.180
+Epoch id: 2, Training steps: 500, Avg loss: 0.200
+Epoch id: 2, Training steps: 600, Avg loss: 0.220
+Epoch id: 2, Training steps: 700, Avg loss: 0.196
+Epoch id: 2, Training steps: 800, Avg loss: 0.208
+Epoch id: 2, Training steps: 900, Avg loss: 0.177
+Epoch id: 2, Training steps: 1000, Avg loss: 0.193
+Epoch id: 2, Training steps: 1100, Avg loss: 0.203
+Epoch id: 2, Training steps: 1200, Avg loss: 0.181
+Epoch id: 2, Training steps: 1300, Avg loss: 0.176
+Epoch id: 2, Training steps: 1400, Avg loss: 0.162
+Epoch id: 2, Training steps: 1500, Avg loss: 0.201
+Epoch id: 2, Training steps: 1600, Avg loss: 0.214
+Epoch id: 2, Training steps: 1700, Avg loss: 0.190
+Epoch id: 2, Training steps: 1800, Avg loss: 0.132
+Epoch id: 2, Training steps: 1900, Avg loss: 0.195
+Epoch id: 2, Training steps: 2000, Avg loss: 0.133
+Epoch id: 2, Training steps: 2100, Avg loss: 0.170
+Epoch id: 2, Training steps: 2200, Avg loss: 0.165
+Epoch id: 2, Training steps: 2300, Avg loss: 0.181
+Epoch id: 2, Training steps: 2400, Avg loss: 0.181
+Epoch id: 2, Training steps: 2500, Avg loss: 0.162
+Epoch id: 2, Training steps: 2600, Avg loss: 0.162
+              precision    recall  f1-score   support
+
+           0      0.877     0.919     0.897       519
+           1      1.000     0.444     0.615        27
+           2      0.970     0.964     0.967      1535
+
+    accuracy                          0.946      2081
+   macro avg      0.949     0.776     0.827      2081
+weighted avg      0.947     0.946     0.945      2081
+
+Epoch id: 3, Training steps: 100, Avg loss: 0.141
+Epoch id: 3, Training steps: 200, Avg loss: 0.132
+Epoch id: 3, Training steps: 300, Avg loss: 0.158
+Epoch id: 3, Training steps: 400, Avg loss: 0.135
+Epoch id: 3, Training steps: 500, Avg loss: 0.162
+Epoch id: 3, Training steps: 600, Avg loss: 0.157
+Epoch id: 3, Training steps: 700, Avg loss: 0.166
+Epoch id: 3, Training steps: 800, Avg loss: 0.153
+Epoch id: 3, Training steps: 900, Avg loss: 0.106
+Epoch id: 3, Training steps: 1000, Avg loss: 0.162
+Epoch id: 3, Training steps: 1100, Avg loss: 0.134
+Epoch id: 3, Training steps: 1200, Avg loss: 0.132
+Epoch id: 3, Training steps: 1300, Avg loss: 0.116
+Epoch id: 3, Training steps: 1400, Avg loss: 0.108
+Epoch id: 3, Training steps: 1500, Avg loss: 0.140
+Epoch id: 3, Training steps: 1600, Avg loss: 0.153
+Epoch id: 3, Training steps: 1700, Avg loss: 0.148
+Epoch id: 3, Training steps: 1800, Avg loss: 0.109
+Epoch id: 3, Training steps: 1900, Avg loss: 0.162
+Epoch id: 3, Training steps: 2000, Avg loss: 0.111
+Epoch id: 3, Training steps: 2100, Avg loss: 0.148
+Epoch id: 3, Training steps: 2200, Avg loss: 0.142
+Epoch id: 3, Training steps: 2300, Avg loss: 0.122
+Epoch id: 3, Training steps: 2400, Avg loss: 0.145
+Epoch id: 3, Training steps: 2500, Avg loss: 0.124
+Epoch id: 3, Training steps: 2600, Avg loss: 0.114
+              precision    recall  f1-score   support
+
+           0      0.896     0.925     0.910       519
+           1      1.000     0.444     0.615        27
+           2      0.972     0.971     0.971      1535
+
+    accuracy                          0.952      2081
+   macro avg      0.956     0.780     0.832      2081
+weighted avg      0.953     0.952     0.951      2081
+
+Epoch id: 4, Training steps: 100, Avg loss: 0.114
+Epoch id: 4, Training steps: 200, Avg loss: 0.092
+Epoch id: 4, Training steps: 300, Avg loss: 0.134
+Epoch id: 4, Training steps: 400, Avg loss: 0.107
+Epoch id: 4, Training steps: 500, Avg loss: 0.125
+Epoch id: 4, Training steps: 600, Avg loss: 0.129
+Epoch id: 4, Training steps: 700, Avg loss: 0.135
+Epoch id: 4, Training steps: 800, Avg loss: 0.113
+Epoch id: 4, Training steps: 900, Avg loss: 0.082
+Epoch id: 4, Training steps: 1000, Avg loss: 0.125
+Epoch id: 4, Training steps: 1100, Avg loss: 0.107
+Epoch id: 4, Training steps: 1200, Avg loss: 0.117
+Epoch id: 4, Training steps: 1300, Avg loss: 0.090
+Epoch id: 4, Training steps: 1400, Avg loss: 0.114
+Epoch id: 4, Training steps: 1500, Avg loss: 0.120
+Epoch id: 4, Training steps: 1600, Avg loss: 0.127
+Epoch id: 4, Training steps: 1700, Avg loss: 0.126
+Epoch id: 4, Training steps: 1800, Avg loss: 0.082
+Epoch id: 4, Training steps: 1900, Avg loss: 0.127
+Epoch id: 4, Training steps: 2000, Avg loss: 0.092
+Epoch id: 4, Training steps: 2100, Avg loss: 0.135
+Epoch id: 4, Training steps: 2200, Avg loss: 0.119
+Epoch id: 4, Training steps: 2300, Avg loss: 0.095
+Epoch id: 4, Training steps: 2400, Avg loss: 0.138
+Epoch id: 4, Training steps: 2500, Avg loss: 0.095
+Epoch id: 4, Training steps: 2600, Avg loss: 0.104
+              precision    recall  f1-score   support
+
+           0      0.927     0.906     0.916       519
+           1      0.929     0.481     0.634        27
+           2      0.965     0.981     0.973      1535
+
+    accuracy                          0.956      2081
+   macro avg      0.940     0.789     0.841      2081
+weighted avg      0.955     0.956     0.955      2081
+
+Epoch id: 5, Training steps: 100, Avg loss: 0.092
+Epoch id: 5, Training steps: 200, Avg loss: 0.076
+Epoch id: 5, Training steps: 300, Avg loss: 0.117
+Epoch id: 5, Training steps: 400, Avg loss: 0.092
+Epoch id: 5, Training steps: 500, Avg loss: 0.114
+Epoch id: 5, Training steps: 600, Avg loss: 0.093
+Epoch id: 5, Training steps: 700, Avg loss: 0.112
+Epoch id: 5, Training steps: 800, Avg loss: 0.106
+Epoch id: 5, Training steps: 900, Avg loss: 0.075
+Epoch id: 5, Training steps: 1000, Avg loss: 0.109
+Epoch id: 5, Training steps: 1100, Avg loss: 0.098
+Epoch id: 5, Training steps: 1200, Avg loss: 0.109
+Epoch id: 5, Training steps: 1300, Avg loss: 0.083
+Epoch id: 5, Training steps: 1400, Avg loss: 0.093
+Epoch id: 5, Training steps: 1500, Avg loss: 0.108
+Epoch id: 5, Training steps: 1600, Avg loss: 0.109
+Epoch id: 5, Training steps: 1700, Avg loss: 0.095
+Epoch id: 5, Training steps: 1800, Avg loss: 0.073
+Epoch id: 5, Training steps: 1900, Avg loss: 0.112
+Epoch id: 5, Training steps: 2000, Avg loss: 0.077
+Epoch id: 5, Training steps: 2100, Avg loss: 0.120
+Epoch id: 5, Training steps: 2200, Avg loss: 0.113
+Epoch id: 5, Training steps: 2300, Avg loss: 0.082
+Epoch id: 5, Training steps: 2400, Avg loss: 0.124
+Epoch id: 5, Training steps: 2500, Avg loss: 0.083
+Epoch id: 5, Training steps: 2600, Avg loss: 0.087
+              precision    recall  f1-score   support
+
+           0      0.925     0.925     0.925       519
+           1      0.867     0.481     0.619        27
+           2      0.972     0.980     0.976      1535
+
+    accuracy                          0.960      2081
+   macro avg      0.921     0.795     0.840      2081
+weighted avg      0.959     0.960     0.959      2081
+
+Epoch id: 6, Training steps: 100, Avg loss: 0.070
+Epoch id: 6, Training steps: 200, Avg loss: 0.068
+Epoch id: 6, Training steps: 300, Avg loss: 0.099
+Epoch id: 6, Training steps: 400, Avg loss: 0.080
+Epoch id: 6, Training steps: 500, Avg loss: 0.092
+Epoch id: 6, Training steps: 600, Avg loss: 0.111
+Epoch id: 6, Training steps: 700, Avg loss: 0.096
+Epoch id: 6, Training steps: 800, Avg loss: 0.091
+Epoch id: 6, Training steps: 900, Avg loss: 0.056
+Epoch id: 6, Training steps: 1000, Avg loss: 0.103
+Epoch id: 6, Training steps: 1100, Avg loss: 0.075
+Epoch id: 6, Training steps: 1200, Avg loss: 0.095
+Epoch id: 6, Training steps: 1300, Avg loss: 0.066
+Epoch id: 6, Training steps: 1400, Avg loss: 0.086
+Epoch id: 6, Training steps: 1500, Avg loss: 0.090
+Epoch id: 6, Training steps: 1600, Avg loss: 0.091
+Epoch id: 6, Training steps: 1700, Avg loss: 0.094
+Epoch id: 6, Training steps: 1800, Avg loss: 0.063
+Epoch id: 6, Training steps: 1900, Avg loss: 0.087
+Epoch id: 6, Training steps: 2000, Avg loss: 0.073
+Epoch id: 6, Training steps: 2100, Avg loss: 0.110
+Epoch id: 6, Training steps: 2200, Avg loss: 0.096
+Epoch id: 6, Training steps: 2300, Avg loss: 0.068
+Epoch id: 6, Training steps: 2400, Avg loss: 0.092
+Epoch id: 6, Training steps: 2500, Avg loss: 0.076
+Epoch id: 6, Training steps: 2600, Avg loss: 0.096
+              precision    recall  f1-score   support
+
+           0      0.929     0.931     0.930       519
+           1      0.842     0.593     0.696        27
+           2      0.975     0.979     0.977      1535
+
+    accuracy                          0.962      2081
+   macro avg      0.915     0.834     0.867      2081
+weighted avg      0.962     0.962     0.962      2081
+
+Epoch id: 7, Training steps: 100, Avg loss: 0.071
+Epoch id: 7, Training steps: 200, Avg loss: 0.067
+Epoch id: 7, Training steps: 300, Avg loss: 0.088
+Epoch id: 7, Training steps: 400, Avg loss: 0.068
+Epoch id: 7, Training steps: 500, Avg loss: 0.093
+Epoch id: 7, Training steps: 600, Avg loss: 0.093
+Epoch id: 7, Training steps: 700, Avg loss: 0.092
+Epoch id: 7, Training steps: 800, Avg loss: 0.083
+Epoch id: 7, Training steps: 900, Avg loss: 0.053
+Epoch id: 7, Training steps: 1000, Avg loss: 0.093
+Epoch id: 7, Training steps: 1100, Avg loss: 0.065
+Epoch id: 7, Training steps: 1200, Avg loss: 0.086
+Epoch id: 7, Training steps: 1300, Avg loss: 0.053
+Epoch id: 7, Training steps: 1400, Avg loss: 0.074
+Epoch id: 7, Training steps: 1500, Avg loss: 0.090
+Epoch id: 7, Training steps: 1600, Avg loss: 0.090
+Epoch id: 7, Training steps: 1700, Avg loss: 0.080
+Epoch id: 7, Training steps: 1800, Avg loss: 0.066
+Epoch id: 7, Training steps: 1900, Avg loss: 0.095
+Epoch id: 7, Training steps: 2000, Avg loss: 0.053
+Epoch id: 7, Training steps: 2100, Avg loss: 0.098
+Epoch id: 7, Training steps: 2200, Avg loss: 0.073
+Epoch id: 7, Training steps: 2300, Avg loss: 0.063
+Epoch id: 7, Training steps: 2400, Avg loss: 0.097
+Epoch id: 7, Training steps: 2500, Avg loss: 0.061
+Epoch id: 7, Training steps: 2600, Avg loss: 0.090
+              precision    recall  f1-score   support
+
+           0      0.939     0.927     0.933       519
+           1      0.889     0.593     0.711        27
+           2      0.973     0.983     0.978      1535
+
+    accuracy                          0.964      2081
+   macro avg      0.934     0.834     0.874      2081
+weighted avg      0.963     0.964     0.963      2081
+
+Epoch id: 8, Training steps: 100, Avg loss: 0.063
+Epoch id: 8, Training steps: 200, Avg loss: 0.057
+Epoch id: 8, Training steps: 300, Avg loss: 0.072
+Epoch id: 8, Training steps: 400, Avg loss: 0.066
+Epoch id: 8, Training steps: 500, Avg loss: 0.072
+Epoch id: 8, Training steps: 600, Avg loss: 0.073
+Epoch id: 8, Training steps: 700, Avg loss: 0.072
+Epoch id: 8, Training steps: 800, Avg loss: 0.073
+Epoch id: 8, Training steps: 900, Avg loss: 0.041
+Epoch id: 8, Training steps: 1000, Avg loss: 0.086
+Epoch id: 8, Training steps: 1100, Avg loss: 0.055
+Epoch id: 8, Training steps: 1200, Avg loss: 0.086
+Epoch id: 8, Training steps: 1300, Avg loss: 0.046
+Epoch id: 8, Training steps: 1400, Avg loss: 0.066
+Epoch id: 8, Training steps: 1500, Avg loss: 0.082
+Epoch id: 8, Training steps: 1600, Avg loss: 0.086
+Epoch id: 8, Training steps: 1700, Avg loss: 0.073
+Epoch id: 8, Training steps: 1800, Avg loss: 0.052
+Epoch id: 8, Training steps: 1900, Avg loss: 0.088
+Epoch id: 8, Training steps: 2000, Avg loss: 0.047
+Epoch id: 8, Training steps: 2100, Avg loss: 0.093
+Epoch id: 8, Training steps: 2200, Avg loss: 0.048
+Epoch id: 8, Training steps: 2300, Avg loss: 0.052
+Epoch id: 8, Training steps: 2400, Avg loss: 0.087
+Epoch id: 8, Training steps: 2500, Avg loss: 0.062
+Epoch id: 8, Training steps: 2600, Avg loss: 0.076
+              precision    recall  f1-score   support
+
+           0      0.945     0.931     0.938       519
+           1      0.889     0.593     0.711        27
+           2      0.974     0.985     0.980      1535
+
+    accuracy                          0.966      2081
+   macro avg      0.936     0.836     0.876      2081
+weighted avg      0.966     0.966     0.966      2081
+
+Epoch id: 9, Training steps: 100, Avg loss: 0.054
+Epoch id: 9, Training steps: 200, Avg loss: 0.041
+Epoch id: 9, Training steps: 300, Avg loss: 0.058
+Epoch id: 9, Training steps: 400, Avg loss: 0.059
+Epoch id: 9, Training steps: 500, Avg loss: 0.076
+Epoch id: 9, Training steps: 600, Avg loss: 0.058
+Epoch id: 9, Training steps: 700, Avg loss: 0.074
+Epoch id: 9, Training steps: 800, Avg loss: 0.078
+Epoch id: 9, Training steps: 900, Avg loss: 0.035
+Epoch id: 9, Training steps: 1000, Avg loss: 0.074
+Epoch id: 9, Training steps: 1100, Avg loss: 0.051
+Epoch id: 9, Training steps: 1200, Avg loss: 0.067
+Epoch id: 9, Training steps: 1300, Avg loss: 0.048
+Epoch id: 9, Training steps: 1400, Avg loss: 0.074
+Epoch id: 9, Training steps: 1500, Avg loss: 0.063
+Epoch id: 9, Training steps: 1600, Avg loss: 0.076
+Epoch id: 9, Training steps: 1700, Avg loss: 0.062
+Epoch id: 9, Training steps: 1800, Avg loss: 0.044
+Epoch id: 9, Training steps: 1900, Avg loss: 0.079
+Epoch id: 9, Training steps: 2000, Avg loss: 0.054
+Epoch id: 9, Training steps: 2100, Avg loss: 0.085
+Epoch id: 9, Training steps: 2200, Avg loss: 0.050
+Epoch id: 9, Training steps: 2300, Avg loss: 0.049
+Epoch id: 9, Training steps: 2400, Avg loss: 0.054
+Epoch id: 9, Training steps: 2500, Avg loss: 0.055
+Epoch id: 9, Training steps: 2600, Avg loss: 0.058
+              precision    recall  f1-score   support
+
+           0      0.953     0.938     0.946       519
+           1      0.905     0.704     0.792        27
+           2      0.978     0.987     0.982      1535
+
+    accuracy                          0.971      2081
+   macro avg      0.945     0.876     0.907      2081
+weighted avg      0.971     0.971     0.971      2081
+
+Epoch id: 10, Training steps: 100, Avg loss: 0.042
+Epoch id: 10, Training steps: 200, Avg loss: 0.050
+Epoch id: 10, Training steps: 300, Avg loss: 0.048
+Epoch id: 10, Training steps: 400, Avg loss: 0.050
+Epoch id: 10, Training steps: 500, Avg loss: 0.064
+Epoch id: 10, Training steps: 600, Avg loss: 0.063
+Epoch id: 10, Training steps: 700, Avg loss: 0.069
+Epoch id: 10, Training steps: 800, Avg loss: 0.061
+Epoch id: 10, Training steps: 900, Avg loss: 0.043
+Epoch id: 10, Training steps: 1000, Avg loss: 0.078
+Epoch id: 10, Training steps: 1100, Avg loss: 0.059
+Epoch id: 10, Training steps: 1200, Avg loss: 0.067
+Epoch id: 10, Training steps: 1300, Avg loss: 0.032
+Epoch id: 10, Training steps: 1400, Avg loss: 0.049
+Epoch id: 10, Training steps: 1500, Avg loss: 0.067
+Epoch id: 10, Training steps: 1600, Avg loss: 0.064
+Epoch id: 10, Training steps: 1700, Avg loss: 0.063
+Epoch id: 10, Training steps: 1800, Avg loss: 0.047
+Epoch id: 10, Training steps: 1900, Avg loss: 0.071
+Epoch id: 10, Training steps: 2000, Avg loss: 0.030
+Epoch id: 10, Training steps: 2100, Avg loss: 0.075
+Epoch id: 10, Training steps: 2200, Avg loss: 0.036
+Epoch id: 10, Training steps: 2300, Avg loss: 0.046
+Epoch id: 10, Training steps: 2400, Avg loss: 0.068
+Epoch id: 10, Training steps: 2500, Avg loss: 0.040
+Epoch id: 10, Training steps: 2600, Avg loss: 0.063
+              precision    recall  f1-score   support
+
+           0      0.959     0.938     0.948       519
+           1      0.909     0.741     0.816        27
+           2      0.978     0.988     0.983      1535
+
+    accuracy                          0.973      2081
+   macro avg      0.949     0.889     0.916      2081
+weighted avg      0.972     0.973     0.972      2081
+
+Epoch id: 11, Training steps: 100, Avg loss: 0.051
+Epoch id: 11, Training steps: 200, Avg loss: 0.034
+Epoch id: 11, Training steps: 300, Avg loss: 0.044
+Epoch id: 11, Training steps: 400, Avg loss: 0.054
+Epoch id: 11, Training steps: 500, Avg loss: 0.073
+Epoch id: 11, Training steps: 600, Avg loss: 0.038
+Epoch id: 11, Training steps: 700, Avg loss: 0.064
+Epoch id: 11, Training steps: 800, Avg loss: 0.063
+Epoch id: 11, Training steps: 900, Avg loss: 0.048
+Epoch id: 11, Training steps: 1000, Avg loss: 0.064
+Epoch id: 11, Training steps: 1100, Avg loss: 0.053
+Epoch id: 11, Training steps: 1200, Avg loss: 0.056
+Epoch id: 11, Training steps: 1300, Avg loss: 0.023
+Epoch id: 11, Training steps: 1400, Avg loss: 0.046
+Epoch id: 11, Training steps: 1500, Avg loss: 0.059
+Epoch id: 11, Training steps: 1600, Avg loss: 0.058
+Epoch id: 11, Training steps: 1700, Avg loss: 0.052
+Epoch id: 11, Training steps: 1800, Avg loss: 0.042
+Epoch id: 11, Training steps: 1900, Avg loss: 0.066
+Epoch id: 11, Training steps: 2000, Avg loss: 0.031
+Epoch id: 11, Training steps: 2100, Avg loss: 0.051
+Epoch id: 11, Training steps: 2200, Avg loss: 0.032
+Epoch id: 11, Training steps: 2300, Avg loss: 0.048
+Epoch id: 11, Training steps: 2400, Avg loss: 0.054
+Epoch id: 11, Training steps: 2500, Avg loss: 0.037
+Epoch id: 11, Training steps: 2600, Avg loss: 0.056
+              precision    recall  f1-score   support
+
+           0      0.955     0.942     0.949       519
+           1      0.870     0.741     0.800        27
+           2      0.980     0.987     0.983      1535
+
+    accuracy                          0.973      2081
+   macro avg      0.935     0.890     0.911      2081
+weighted avg      0.972     0.973     0.972      2081
+
+Epoch id: 12, Training steps: 100, Avg loss: 0.034
+Epoch id: 12, Training steps: 200, Avg loss: 0.033
+Epoch id: 12, Training steps: 300, Avg loss: 0.043
+Epoch id: 12, Training steps: 400, Avg loss: 0.048
+Epoch id: 12, Training steps: 500, Avg loss: 0.072
+Epoch id: 12, Training steps: 600, Avg loss: 0.040
+Epoch id: 12, Training steps: 700, Avg loss: 0.061
+Epoch id: 12, Training steps: 800, Avg loss: 0.056
+Epoch id: 12, Training steps: 900, Avg loss: 0.036
+Epoch id: 12, Training steps: 1000, Avg loss: 0.064
+Epoch id: 12, Training steps: 1100, Avg loss: 0.052
+Epoch id: 12, Training steps: 1200, Avg loss: 0.067
+Epoch id: 12, Training steps: 1300, Avg loss: 0.021
+Epoch id: 12, Training steps: 1400, Avg loss: 0.049
+Epoch id: 12, Training steps: 1500, Avg loss: 0.053
+Epoch id: 12, Training steps: 1600, Avg loss: 0.063
+Epoch id: 12, Training steps: 1700, Avg loss: 0.066
+Epoch id: 12, Training steps: 1800, Avg loss: 0.031
+Epoch id: 12, Training steps: 1900, Avg loss: 0.042
+Epoch id: 12, Training steps: 2000, Avg loss: 0.030
+Epoch id: 12, Training steps: 2100, Avg loss: 0.055
+Epoch id: 12, Training steps: 2200, Avg loss: 0.034
+Epoch id: 12, Training steps: 2300, Avg loss: 0.045
+Epoch id: 12, Training steps: 2400, Avg loss: 0.059
+Epoch id: 12, Training steps: 2500, Avg loss: 0.029
+Epoch id: 12, Training steps: 2600, Avg loss: 0.063
+              precision    recall  f1-score   support
+
+           0      0.966     0.938     0.952       519
+           1      0.952     0.741     0.833        27
+           2      0.978     0.992     0.985      1535
+
+    accuracy                          0.975      2081
+   macro avg      0.966     0.890     0.923      2081
+weighted avg      0.975     0.975     0.975      2081
+
+Epoch id: 13, Training steps: 100, Avg loss: 0.032
+Epoch id: 13, Training steps: 200, Avg loss: 0.022
+Epoch id: 13, Training steps: 300, Avg loss: 0.032
+Epoch id: 13, Training steps: 400, Avg loss: 0.053
+Epoch id: 13, Training steps: 500, Avg loss: 0.059
+Epoch id: 13, Training steps: 600, Avg loss: 0.042
+Epoch id: 13, Training steps: 700, Avg loss: 0.053
+Epoch id: 13, Training steps: 800, Avg loss: 0.059
+Epoch id: 13, Training steps: 900, Avg loss: 0.033
+Epoch id: 13, Training steps: 1000, Avg loss: 0.063
+Epoch id: 13, Training steps: 1100, Avg loss: 0.054
+Epoch id: 13, Training steps: 1200, Avg loss: 0.047
+Epoch id: 13, Training steps: 1300, Avg loss: 0.012
+Epoch id: 13, Training steps: 1400, Avg loss: 0.041
+Epoch id: 13, Training steps: 1500, Avg loss: 0.046
+Epoch id: 13, Training steps: 1600, Avg loss: 0.053
+Epoch id: 13, Training steps: 1700, Avg loss: 0.052
+Epoch id: 13, Training steps: 1800, Avg loss: 0.029
+Epoch id: 13, Training steps: 1900, Avg loss: 0.058
+Epoch id: 13, Training steps: 2000, Avg loss: 0.021
+Epoch id: 13, Training steps: 2100, Avg loss: 0.052
+Epoch id: 13, Training steps: 2200, Avg loss: 0.027
+Epoch id: 13, Training steps: 2300, Avg loss: 0.035
+Epoch id: 13, Training steps: 2400, Avg loss: 0.053
+Epoch id: 13, Training steps: 2500, Avg loss: 0.026
+Epoch id: 13, Training steps: 2600, Avg loss: 0.052
+              precision    recall  f1-score   support
+
+           0      0.968     0.933     0.950       519
+           1      0.950     0.704     0.809        27
+           2      0.976     0.992     0.984      1535
+
+    accuracy                          0.974      2081
+   macro avg      0.965     0.876     0.914      2081
+weighted avg      0.973     0.974     0.973      2081
+
+Epoch id: 14, Training steps: 100, Avg loss: 0.023
+Epoch id: 14, Training steps: 200, Avg loss: 0.027
+Epoch id: 14, Training steps: 300, Avg loss: 0.036
+Epoch id: 14, Training steps: 400, Avg loss: 0.044
+Epoch id: 14, Training steps: 500, Avg loss: 0.063
+Epoch id: 14, Training steps: 600, Avg loss: 0.037
+Epoch id: 14, Training steps: 700, Avg loss: 0.051
+Epoch id: 14, Training steps: 800, Avg loss: 0.046
+Epoch id: 14, Training steps: 900, Avg loss: 0.023
+Epoch id: 14, Training steps: 1000, Avg loss: 0.045
+Epoch id: 14, Training steps: 1100, Avg loss: 0.043
+Epoch id: 14, Training steps: 1200, Avg loss: 0.045
+Epoch id: 14, Training steps: 1300, Avg loss: 0.014
+Epoch id: 14, Training steps: 1400, Avg loss: 0.033
+Epoch id: 14, Training steps: 1500, Avg loss: 0.040
+Epoch id: 14, Training steps: 1600, Avg loss: 0.044
+Epoch id: 14, Training steps: 1700, Avg loss: 0.061
+Epoch id: 14, Training steps: 1800, Avg loss: 0.031
+Epoch id: 14, Training steps: 1900, Avg loss: 0.054
+Epoch id: 14, Training steps: 2000, Avg loss: 0.021
+Epoch id: 14, Training steps: 2100, Avg loss: 0.049
+Epoch id: 14, Training steps: 2200, Avg loss: 0.023
+Epoch id: 14, Training steps: 2300, Avg loss: 0.045
+Epoch id: 14, Training steps: 2400, Avg loss: 0.041
+Epoch id: 14, Training steps: 2500, Avg loss: 0.012
+Epoch id: 14, Training steps: 2600, Avg loss: 0.046
+              precision    recall  f1-score   support
+
+           0      0.972     0.921     0.946       519
+           1      0.947     0.667     0.783        27
+           2      0.971     0.993     0.982      1535
+
+    accuracy                          0.971      2081
+   macro avg      0.963     0.860     0.903      2081
+weighted avg      0.971     0.971     0.971      2081
+
+Epoch id: 15, Training steps: 100, Avg loss: 0.031
+Epoch id: 15, Training steps: 200, Avg loss: 0.019
+Epoch id: 15, Training steps: 300, Avg loss: 0.033
+Epoch id: 15, Training steps: 400, Avg loss: 0.034
+Epoch id: 15, Training steps: 500, Avg loss: 0.052
+Epoch id: 15, Training steps: 600, Avg loss: 0.049
+Epoch id: 15, Training steps: 700, Avg loss: 0.036
+Epoch id: 15, Training steps: 800, Avg loss: 0.059
+Epoch id: 15, Training steps: 900, Avg loss: 0.026
+Epoch id: 15, Training steps: 1000, Avg loss: 0.035
+Epoch id: 15, Training steps: 1100, Avg loss: 0.040
+Epoch id: 15, Training steps: 1200, Avg loss: 0.038
+Epoch id: 15, Training steps: 1300, Avg loss: 0.012
+Epoch id: 15, Training steps: 1400, Avg loss: 0.024
+Epoch id: 15, Training steps: 1500, Avg loss: 0.038
+Epoch id: 15, Training steps: 1600, Avg loss: 0.042
+Epoch id: 15, Training steps: 1700, Avg loss: 0.058
+Epoch id: 15, Training steps: 1800, Avg loss: 0.034
+Epoch id: 15, Training steps: 1900, Avg loss: 0.050
+Epoch id: 15, Training steps: 2000, Avg loss: 0.019
+Epoch id: 15, Training steps: 2100, Avg loss: 0.046
+Epoch id: 15, Training steps: 2200, Avg loss: 0.023
+Epoch id: 15, Training steps: 2300, Avg loss: 0.042
+Epoch id: 15, Training steps: 2400, Avg loss: 0.037
+Epoch id: 15, Training steps: 2500, Avg loss: 0.030
+Epoch id: 15, Training steps: 2600, Avg loss: 0.040
+              precision    recall  f1-score   support
+
+           0      0.968     0.938     0.953       519
+           1      0.947     0.667     0.783        27
+           2      0.978     0.993     0.985      1535
+
+    accuracy                          0.975      2081
+   macro avg      0.964     0.866     0.907      2081
+weighted avg      0.975     0.975     0.974      2081
+
+Test set evaluation.
+The number of evaluation instances:  2081
+              precision    recall  f1-score   support
+
+           0      0.934     0.962     0.948       474
+           1      1.000     0.545     0.706        22
+           2      0.985     0.983     0.984      1585
+
+    accuracy                          0.974      2081
+   macro avg      0.973     0.830     0.879      2081
+weighted avg      0.974     0.974     0.973      2081
+
+Namespace(output_model_path='../other/classifier_model_y.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=2e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=42)
+Start training.
+Batch size:  8
+The number of training instances: 20819
+Epoch id: 1, Training steps: 100, Avg loss: 1.834
+Epoch id: 1, Training steps: 200, Avg loss: 1.299
+Epoch id: 1, Training steps: 300, Avg loss: 0.822
+Epoch id: 1, Training steps: 400, Avg loss: 0.654
+Epoch id: 1, Training steps: 500, Avg loss: 0.660
+Epoch id: 1, Training steps: 600, Avg loss: 0.639
+Epoch id: 1, Training steps: 700, Avg loss: 0.604
+Epoch id: 1, Training steps: 800, Avg loss: 0.613
+Epoch id: 1, Training steps: 900, Avg loss: 0.565
+Epoch id: 1, Training steps: 1000, Avg loss: 0.583
+Epoch id: 1, Training steps: 1100, Avg loss: 0.567
+Epoch id: 1, Training steps: 1200, Avg loss: 0.544
+Epoch id: 1, Training steps: 1300, Avg loss: 0.492
+Epoch id: 1, Training steps: 1400, Avg loss: 0.424
+Epoch id: 1, Training steps: 1500, Avg loss: 0.393
+Epoch id: 1, Training steps: 1600, Avg loss: 0.373
+Epoch id: 1, Training steps: 1700, Avg loss: 0.286
+Epoch id: 1, Training steps: 1800, Avg loss: 0.217
+Epoch id: 1, Training steps: 1900, Avg loss: 0.255
+Epoch id: 1, Training steps: 2000, Avg loss: 0.176
+Epoch id: 1, Training steps: 2100, Avg loss: 0.213
+Epoch id: 1, Training steps: 2200, Avg loss: 0.200
+Epoch id: 1, Training steps: 2300, Avg loss: 0.227
+Epoch id: 1, Training steps: 2400, Avg loss: 0.237
+Epoch id: 1, Training steps: 2500, Avg loss: 0.228
+Epoch id: 1, Training steps: 2600, Avg loss: 0.194
+              precision    recall  f1-score   support
+
+           0      0.870     0.838     0.854       519
+           1      0.000     0.000     0.000        27
+           2      0.941     0.969     0.954      1534
+
+    accuracy                          0.924      2080
+   macro avg      0.604     0.602     0.603      2080
+weighted avg      0.911     0.924     0.917      2080
+
+Epoch id: 2, Training steps: 100, Avg loss: 0.191

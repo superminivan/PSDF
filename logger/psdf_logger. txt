@@ -1,0 +1,58 @@
+================================================================================
+PSDF Framework - Psycho-Social Dynamics for PIEA
+================================================================================
+Namespace(output_model_path='../other/psdf_classifier_model.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Model parameters: 95,196,341
+Start training with PSDF framework...
+================================================================================
+PSDF Framework - Psycho-Social Dynamics for PIEA
+================================================================================
+Namespace(output_model_path='../other/psdf_classifier_model.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=7e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=3)
+Model parameters: 95,196,341
+Start training with PSDF framework...
+================================================================================
+PSDF Framework - Psycho-Social Dynamics for PIEA
+================================================================================
+Namespace(output_model_path='../other/psdf_classifier_model.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=4e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=42)
+Model parameters: 95,196,341
+Start training with PSDF framework...
+================================================================================
+PSDF Framework - Psycho-Social Dynamics for PIEA
+================================================================================
+Namespace(output_model_path='../other/psdf_classifier_model.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=4e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=42)
+Model parameters: 95,196,341
+Start training with PSDF framework...
+Batch size:  8
+The number of training instances: 14000
+================================================================================
+PSDF Framework - Psycho-Social Dynamics for PIEA
+================================================================================
+Namespace(output_model_path='../other/psdf_classifier_model.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=4e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=42)
+Model parameters: 95,196,341
+Start training with PSDF framework...
+Batch size:  8
+The number of training instances: 14000
+================================================================================
+PSDF Framework - Psycho-Social Dynamics for PIEA
+================================================================================
+Namespace(output_model_path='../other/psdf_classifier_model.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=4e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=42)
+Model parameters: 95,196,341
+Start training with PSDF framework...
+Batch size:  8
+The number of training instances: 14000
+================================================================================
+PSDF Framework - Psycho-Social Dynamics for PIEA
+================================================================================
+Namespace(output_model_path='../other/psdf_classifier_model.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=4e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=42)
+Model parameters: 95,196,341
+Start training with PSDF framework...
+Batch size:  8
+The number of training instances: 14000
+================================================================================
+PSDF Framework - Psycho-Social Dynamics for PIEA
+================================================================================
+Namespace(output_model_path='../other/psdf_classifier_model.bin', dataset='/work/rappie/RAPPIE-main/RAPPIE/dataset/twitter_glm/', emo_vec_path='other/emo_vector.json', batch_size=8, bidirectional=False, high_encoder='bi-lstm', pooling='mean', learning_rate=4e-06, weight_decay_rate=0.01, warmup=0.1, dropout=0.5, epochs_num=15, report_steps=100, seed=42)
+Model parameters: 101,828,105
+Start training with PSDF framework...
+Batch size:  8
+The number of training instances: 14000
